@@ -1,0 +1,199 @@
+
+<section class="add-zone-page">
+    <header class="page-header">
+        <div class="add-zone-page__heading">
+            <a
+                class="add-zone-back"
+                href="/zones"
+                data-route="/zones"
+                aria-label="Back to Zones"
+            >
+                <span aria-hidden="true">←</span>
+            </a>
+
+            <div>
+                <h1 data-i18n="zones.addPage.title">Add Zone</h1>
+                <p data-i18n="zones.addPage.subtitle">
+                    Create a new zone in your home structure
+                </p>
+            </div>
+        </div>
+    </header>
+
+    <form class="add-zone-form" id="add-zone-form">
+        <section class="add-zone-card">
+            <div class="add-zone-card__header">
+                <h2 data-i18n="zones.addPage.detailsTitle">Zone Details</h2>
+                <p data-i18n="zones.addPage.detailsDescription">
+                    Set the name and basic information for this zone
+                </p>
+            </div>
+
+            <div class="add-zone-fields">
+                <div class="add-zone-field add-zone-field--full">
+                    <label for="zone-name" data-i18n="zones.addPage.name">
+                        Zone Name
+                    </label>
+                    <input
+                        id="zone-name"
+                        name="name"
+                        type="text"
+                        maxlength="80"
+                        placeholder="Enter zone name"
+                        data-i18n-placeholder="zones.addPage.namePlaceholder"
+                        required
+                    >
+                </div>
+
+                <div class="add-zone-field">
+                    <label for="zone-type" data-i18n="zones.addPage.type">
+                        Zone Type
+                    </label>
+                    <select id="zone-type" name="type">
+                        <option value="building" data-i18n="zones.addPage.types.building">Building</option>
+                        <option value="floor" data-i18n="zones.addPage.types.floor">Floor</option>
+                        <option value="room" data-i18n="zones.addPage.types.room">Room</option>
+                        <option value="area" data-i18n="zones.addPage.types.area">Area</option>
+                        <option value="custom" data-i18n="zones.addPage.types.custom">Custom</option>
+                    </select>
+                </div>
+
+                <div class="add-zone-field" id="zone-custom-type-field" hidden>
+                    <label for="zone-custom-type" data-i18n="zones.addPage.customType">
+                        Custom Type
+                    </label>
+                    <input
+                        id="zone-custom-type"
+                        name="custom_type"
+                        type="text"
+                        maxlength="40"
+                        placeholder="Enter custom type"
+                        data-i18n-placeholder="zones.addPage.customTypePlaceholder"
+                    >
+                </div>
+
+                <div class="add-zone-field">
+                    <label for="zone-parent" data-i18n="zones.addPage.parent">
+                        Parent Zone
+                    </label>
+                    <select id="zone-parent" name="parent">
+                        <option value="home" data-i18n="zones.addPage.parents.home">Home</option>
+                        <option value="house" data-i18n="zones.addPage.parents.house">House</option>
+                        <option value="floor-1" data-i18n="zones.addPage.parents.floor1">Floor 1</option>
+                        <option value="floor-2" data-i18n="zones.addPage.parents.floor2">Floor 2</option>
+                        <option value="garage" data-i18n="zones.addPage.parents.garage">Garage</option>
+                        <option value="workshop" data-i18n="zones.addPage.parents.workshop">Workshop</option>
+                        <option value="outdoor" data-i18n="zones.addPage.parents.outdoor">Outdoor Area</option>
+                        <option value="living-room" data-i18n="zones.addPage.parents.livingRoom">Living Room</option>
+                        <option value="kitchen" data-i18n="zones.addPage.parents.kitchen">Kitchen</option>
+                        <option value="bathroom" data-i18n="zones.addPage.parents.bathroom">Bathroom</option>
+                        <option value="garden" data-i18n="zones.addPage.parents.garden">Garden</option>
+                        <option value="recreation" data-i18n="zones.addPage.parents.recreation">Recreation Area</option>
+                    </select>
+                </div>
+
+                <div class="add-zone-field add-zone-field--full">
+                    <label for="zone-description" data-i18n="zones.addPage.description">
+                        Description
+                    </label>
+                    <textarea
+                        id="zone-description"
+                        name="description"
+                        rows="3"
+                        maxlength="250"
+                        placeholder="Add a description (optional)"
+                        data-i18n-placeholder="zones.addPage.descriptionPlaceholder"
+                    ></textarea>
+                    <span class="add-zone-field__hint" data-i18n="zones.addPage.descriptionHint">
+                        Optional. Maximum 250 characters.
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <section class="add-zone-card">
+            <div class="add-zone-card__header">
+                <h2 data-i18n="zones.addPage.iconTitle">Zone Icon</h2>
+                <p data-i18n="zones.addPage.iconDescription">
+                    Choose an icon to represent this zone
+                </p>
+            </div>
+
+            <div class="add-zone-icon-picker" role="group" aria-label="Zone icon">
+                <button class="add-zone-icon-option is-selected" type="button" data-icon="house" aria-pressed="true" aria-label="House"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="building" aria-pressed="false" aria-label="Building"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="layers-2" aria-pressed="false" aria-label="Floor"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="sofa" aria-pressed="false" aria-label="Living room"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="cooking-pot" aria-pressed="false" aria-label="Kitchen"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="bath" aria-pressed="false" aria-label="Bathroom"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="warehouse" aria-pressed="false" aria-label="Garage"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="wrench" aria-pressed="false" aria-label="Workshop"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="trees" aria-pressed="false" aria-label="Outdoor area"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="flower-2" aria-pressed="false" aria-label="Garden"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="park" aria-pressed="false" aria-label="Park"></button>
+                <button class="add-zone-icon-option" type="button" data-icon="land-plot" aria-pressed="false" aria-label="Land"></button>
+            </div>
+            <input type="hidden" id="zone-icon" name="icon" value="house">
+        </section>
+
+        <section class="add-zone-card">
+            <div class="add-zone-card__header">
+                <h2 data-i18n="zones.addPage.photoTitle">Cover Photo</h2>
+                <p data-i18n="zones.addPage.photoDescription">
+                    Add an optional photo for this zone
+                </p>
+            </div>
+
+            <div class="add-zone-photo">
+                <label class="add-zone-photo__upload" for="zone-photo">
+                    <span class="add-zone-photo__icon" aria-hidden="true">+</span>
+                    <span data-i18n="zones.addPage.photoUpload">Choose Photo</span>
+                    <span class="add-zone-photo__hint" data-i18n="zones.addPage.photoHint">
+                        JPG, PNG or WebP
+                    </span>
+                </label>
+                <input
+                    id="zone-photo"
+                    name="photo"
+                    type="file"
+                    accept="image/jpeg,image/png,image/webp"
+                    hidden
+                >
+                <div class="add-zone-photo__preview" id="zone-photo-preview" hidden>
+                    <img id="zone-photo-image" alt="">
+                    <button
+                        class="add-zone-photo__remove"
+                        id="zone-photo-remove"
+                        type="button"
+                        data-i18n="zones.addPage.photoRemove"
+                    >
+                        Remove
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <p class="add-zone-notice" data-i18n="zones.addPage.notice">
+            Zone creation will be available when storage integration is implemented.
+        </p>
+
+        <div class="add-zone-actions">
+            <a
+                class="add-zone-cancel"
+                href="/zones"
+                data-route="/zones"
+                data-i18n="zones.addPage.cancel"
+            >
+                Cancel
+            </a>
+            <button
+                class="add-zone-submit"
+                type="submit"
+                disabled
+                data-i18n="zones.addPage.create"
+            >
+                Create Zone
+            </button>
+        </div>
+    </form>
+</section>

@@ -5,137 +5,293 @@
         <div>
             <h1 id="zones-title" data-i18n="pages.zones">Zones</h1>
             <p class="page-description" data-i18n="zones.description">
-                Manage your home, rooms and other areas.
+                Manage your home, buildings, rooms and other areas.
             </p>
         </div>
 
-        <button
+        <a
             id="zones-add-toggle"
             class="zones-add-button"
-            type="button"
-            aria-expanded="false"
-            aria-controls="zones-form-card"
+            href="/zones/add"
+            data-route="/zones/add"
         >
             <span aria-hidden="true">+</span>
             <span data-i18n="zones.addButton">Add Zone</span>
-        </button>
+        </a>
     </header>
 
-    <div class="zones-overview">
-        <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="128"
-            height="128"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            class="zones-overview__icon lucide lucide-land-plot"
-            aria-hidden="true"
-        >
-            <path d="m12 8 6-3-6-3v10"/>
-            <path d="m8 11.99-5.5 3.14a1 1 0 0 0 0 1.74l8.5 4.86a2 2 0 0 0 2 0l8.5-4.86a1 1 0 0 0 0-1.74L16 12"/>
-            <path d="m6.49 12.85 11.02 6.3"/>
-            <path d="M17.51 12.85 6.5 19.15"/>
-        </svg>
+    <section class="zones-stats" aria-label="Zones overview">
 
-        <div class="zones-overview__count">
-            <strong>12</strong>
-            <span data-i18n="zones.countLabel">Zones</span>
-        </div>
-    </div>
+        <article class="zones-stat-card">
+            <div class="zones-stat-card__icon">
+                <img
+                    src="/assets/icons/land-plot.svg"
+                    alt=""
+                    aria-hidden="true"
+                >
+            </div>
+
+            <div class="zones-stat-card__content">
+                <strong>12</strong>
+                <span data-i18n="zones.stats.totalZones">Total Zones</span>
+            </div>
+        </article>
+
+    </section>
+
+    <nav class="zones-section-nav" aria-label="Zones sections">
+        <button
+            class="zones-section-nav__item is-active"
+            type="button"
+            aria-current="page"
+            data-zones-view="structure"
+        >
+            <span data-i18n="zones.navigation.structure">Structure</span>
+        </button>
+
+        <button
+            class="zones-section-nav__item"
+            type="button"
+            data-zones-view="plans"
+        >
+            <span data-i18n="zones.navigation.plans">Plans</span>
+        </button>
+    </nav>
 
     <section
-        id="zones-form-card"
-        class="zones-form-card"
-        aria-labelledby="zones-form-title"
-        hidden
+        class="zones-structure"
+        aria-labelledby="zones-structure-title"
     >
-        <div class="zones-form-card__header">
-            <h2 id="zones-form-title" data-i18n="zones.formTitle">
-                Add Zone
-            </h2>
+
+        <div class="zones-section-header">
+            <div>
+                <h2
+                    id="zones-structure-title"
+                    data-i18n="zones.structure.title"
+                >
+                    Home Structure
+                </h2>
+
+                <p data-i18n="zones.structure.description">
+                    Organize your buildings, floors, rooms and outdoor areas.
+                </p>
+            </div>
         </div>
 
-        <form id="zones-form">
-            <div class="zones-form">
+        <div class="zones-tree">
 
-                <div class="zones-field zones-field--full">
-                    <label for="zone-name" data-i18n="zones.name">
-                        Zone name
-                    </label>
+            <article class="zones-tree__root">
 
-                    <input
-                        id="zone-name"
-                        name="name"
-                        type="text"
-                        required
-                        maxlength="100"
-                        placeholder="Enter zone name"
-                        data-i18n-placeholder="zones.namePlaceholder"
+                <div class="zones-tree__item zones-tree__item--root">
+                    <div class="zones-tree__icon">
+                        <img
+                            src="/assets/icons/house.svg"
+                            alt=""
+                            aria-hidden="true"
+                        >
+                    </div>
+
+                    <div class="zones-tree__info">
+                        <strong data-i18n="zones.structure.items.home">Home</strong>
+                        <span data-i18n="zones.structure.rootDescription">
+                            Your home and property
+                        </span>
+                    </div>
+
+                    <span
+                        class="zones-tree__root-label"
+                        data-i18n="zones.structure.root"
                     >
+                        Root
+                    </span>
                 </div>
 
-                <div class="zones-field">
-                    <label for="zone-parent" data-i18n="zones.parent">
-                        Parent zone
-                    </label>
+                <div class="zones-tree__children">
 
-                    <select id="zone-parent" name="parent">
-                        <option value="" selected data-i18n="zones.noParent">
-                            No parent zone
-                        </option>
-                    </select>
+                    <div class="zones-tree__group">
+                        <div class="zones-tree__item">
+                            <div class="zones-tree__icon">
+                                <img
+                                    src="/assets/icons/building.svg"
+                                    alt=""
+                                    aria-hidden="true"
+                                >
+                            </div>
+
+                            <div class="zones-tree__info">
+                                <strong data-i18n="zones.structure.items.house">House</strong>
+                                <span data-i18n="zones.addPage.types.building">Building</span>
+                            </div>
+                        </div>
+
+                        <div class="zones-tree__nested">
+                            <div class="zones-tree__item">
+                                <div class="zones-tree__icon">
+                                    <img
+                                        src="/assets/icons/layers-2.svg"
+                                        alt=""
+                                        aria-hidden="true"
+                                    >
+                                </div>
+
+                                <div class="zones-tree__info">
+                                    <strong data-i18n="zones.structure.items.floor1">Floor 1</strong>
+                                    <span data-i18n="zones.addPage.types.floor">Floor</span>
+                                </div>
+                            </div>
+
+                            <div class="zones-tree__nested">
+                                <div class="zones-tree__item zones-tree__item--room">
+                                    <div class="zones-tree__icon">
+                                        <img
+                                            src="/assets/icons/sofa.svg"
+                                            alt=""
+                                            aria-hidden="true"
+                                        >
+                                    </div>
+
+                                    <div class="zones-tree__info">
+                                        <strong data-i18n="zones.structure.items.livingRoom">Living Room</strong>
+                                        <span data-i18n="zones.addPage.types.room">Room</span>
+                                    </div>
+                                </div>
+
+                                <div class="zones-tree__item zones-tree__item--room">
+                                    <div class="zones-tree__icon">
+                                        <img
+                                            src="/assets/icons/cooking-pot.svg"
+                                            alt=""
+                                            aria-hidden="true"
+                                        >
+                                    </div>
+
+                                    <div class="zones-tree__info">
+                                        <strong data-i18n="zones.structure.items.kitchen">Kitchen</strong>
+                                        <span data-i18n="zones.addPage.types.room">Room</span>
+                                    </div>
+                                </div>
+
+                                <div class="zones-tree__item zones-tree__item--room">
+                                    <div class="zones-tree__icon">
+                                        <img
+                                            src="/assets/icons/bath.svg"
+                                            alt=""
+                                            aria-hidden="true"
+                                        >
+                                    </div>
+
+                                    <div class="zones-tree__info">
+                                        <strong data-i18n="zones.structure.items.bathroom">Bathroom</strong>
+                                        <span data-i18n="zones.addPage.types.room">Room</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="zones-tree__item">
+                                <div class="zones-tree__icon">
+                                    <img
+                                        src="/assets/icons/layers-2.svg"
+                                        alt=""
+                                        aria-hidden="true"
+                                    >
+                                </div>
+
+                                <div class="zones-tree__info">
+                                    <strong data-i18n="zones.structure.items.floor2">Floor 2</strong>
+                                    <span data-i18n="zones.addPage.types.floor">Floor</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="zones-tree__group">
+                        <div class="zones-tree__item">
+                            <div class="zones-tree__icon">
+                                <img
+                                    src="/assets/icons/warehouse.svg"
+                                    alt=""
+                                    aria-hidden="true"
+                                >
+                            </div>
+
+                            <div class="zones-tree__info">
+                                <strong data-i18n="zones.structure.items.garage">Garage</strong>
+                                <span data-i18n="zones.addPage.types.building">Building</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="zones-tree__group">
+                        <div class="zones-tree__item">
+                            <div class="zones-tree__icon">
+                                <img
+                                    src="/assets/icons/wrench.svg"
+                                    alt=""
+                                    aria-hidden="true"
+                                >
+                            </div>
+
+                            <div class="zones-tree__info">
+                                <strong data-i18n="zones.structure.items.workshop">Workshop</strong>
+                                <span data-i18n="zones.addPage.types.building">Building</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="zones-tree__group">
+                        <div class="zones-tree__item">
+                            <div class="zones-tree__icon">
+                                <img
+                                    src="/assets/icons/trees.svg"
+                                    alt=""
+                                    aria-hidden="true"
+                                >
+                            </div>
+
+                            <div class="zones-tree__info">
+                                <strong data-i18n="zones.structure.items.outdoor">Outdoor Area</strong>
+                                <span data-i18n="zones.addPage.types.area">Area</span>
+                            </div>
+                        </div>
+
+                        <div class="zones-tree__nested">
+                            <div class="zones-tree__item zones-tree__item--room">
+                                <div class="zones-tree__icon">
+                                    <img
+                                        src="/assets/icons/flower-2.svg"
+                                        alt=""
+                                        aria-hidden="true"
+                                    >
+                                </div>
+
+                                <div class="zones-tree__info">
+                                    <strong data-i18n="zones.structure.items.garden">Garden</strong>
+                                    <span data-i18n="zones.addPage.types.area">Area</span>
+                                </div>
+                            </div>
+
+                            <div class="zones-tree__item zones-tree__item--room">
+                                <div class="zones-tree__icon">
+                                    <img
+                                        src="/assets/icons/park.svg"
+                                        alt=""
+                                        aria-hidden="true"
+                                    >
+                                </div>
+
+                                <div class="zones-tree__info">
+                                    <strong data-i18n="zones.structure.items.recreation">Recreation Area</strong>
+                                    <span data-i18n="zones.addPage.types.area">Area</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
+            </article>
 
-                <div class="zones-field">
-                    <label for="zone-type" data-i18n="zones.type">
-                        Zone type
-                    </label>
+        </div>
 
-                    <select id="zone-type" name="type">
-                        <option value="" selected data-i18n="zones.selectType">
-                            Select zone type
-                        </option>
-                        <option value="home" data-i18n="zones.types.home">Home</option>
-                        <option value="building" data-i18n="zones.types.building">Building</option>
-                        <option value="floor" data-i18n="zones.types.floor">Floor</option>
-                        <option value="room" data-i18n="zones.types.room">Room</option>
-                        <option value="area" data-i18n="zones.types.area">Area</option>
-                    </select>
-                </div>
-
-            </div>
-
-            <div
-                id="zones-form-message"
-                class="zones-form-message"
-                role="status"
-                aria-live="polite"
-                hidden
-            ></div>
-
-            <div class="zones-form-actions">
-                <button
-                    id="zones-cancel"
-                    class="zones-cancel-button"
-                    type="button"
-                    data-i18n="zones.cancel"
-                >
-                    Cancel
-                </button>
-
-                <button
-                    class="zones-submit-button"
-                    type="submit"
-                    data-i18n="zones.create"
-                >
-                    Create Zone
-                </button>
-            </div>
-        </form>
     </section>
 
 </section>

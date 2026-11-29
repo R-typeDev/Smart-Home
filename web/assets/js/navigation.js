@@ -1,3 +1,4 @@
+
 import { loadPage } from "./component-loader.js";
 import { applyTranslations } from "./i18n.js";
 
@@ -21,12 +22,6 @@ const pages = {
         html: "/pages/devices/list/list.html",
         js: "/pages/devices/list/list.js",
         css: "/pages/devices/list/list.css"
-    },
-    "/zones": {
-        name: "zones",
-        html: "/pages/zones/zones.html",
-        js: "/pages/zones/zones.js",
-        css: "/pages/zones/zones.css"
     },
 
     "/devices/add": {
@@ -69,6 +64,20 @@ const pages = {
         html: "/pages/network/diagnostics/diagnostics.html",
         js: "/pages/network/diagnostics/diagnostics.js",
         css: "/pages/network/diagnostics/diagnostics.css"
+    },
+
+    "/zones": {
+        name: "zones",
+        html: "/pages/zones/zones.html",
+        js: "/pages/zones/zones.js",
+        css: "/pages/zones/zones.css"
+    },
+
+    "/zones/add": {
+        name: "zone-add",
+        html: "/pages/zones/add-zone/add-zone.html",
+        js: "/pages/zones/add-zone/add-zone.js",
+        css: "/pages/zones/add-zone/add-zone.css"
     },
 
     "/integrations": {

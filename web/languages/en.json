@@ -36,6 +36,33 @@
         "description": "Manage your home, rooms and other areas.",
         "addButton": "Add Zone",
         "countLabel": "Zones",
+        "stats": {
+            "totalZones": "Total Zones"
+        },
+        "navigation": {
+            "structure": "Structure",
+            "plans": "Plans"
+        },
+        "structure": {
+            "title": "Home Structure",
+            "description": "Manage the structure of your home.",
+            "root": "Home",
+            "rootDescription": "Your home structure starts here.",
+            "items": {
+                "home": "Home",
+                "house": "House",
+                "floor1": "Floor 1",
+                "floor2": "Floor 2",
+                "livingRoom": "Living Room",
+                "kitchen": "Kitchen",
+                "bathroom": "Bathroom",
+                "garage": "Garage",
+                "workshop": "Workshop",
+                "outdoor": "Outdoor Area",
+                "garden": "Garden",
+                "recreation": "Recreation Area"
+            }
+        },
         "formTitle": "Add Zone",
         "name": "Zone name",
         "namePlaceholder": "Enter zone name",
@@ -52,7 +79,53 @@
         },
         "cancel": "Cancel",
         "create": "Create Zone",
-        "previewMessage": "Zone creation will be available in a later step."
+        "previewMessage": "Zone creation will be available in a later step.",
+        "addPage": {
+            "title": "Add Zone",
+            "subtitle": "Create a new zone in your home structure",
+            "detailsTitle": "Zone Details",
+            "detailsDescription": "Set the name and basic information for this zone",
+            "name": "Zone Name",
+            "namePlaceholder": "Enter zone name",
+            "type": "Zone Type",
+            "customType": "Custom Type",
+            "customTypePlaceholder": "Enter custom type",
+            "parent": "Parent Zone",
+            "description": "Description",
+            "descriptionPlaceholder": "Add a description (optional)",
+            "descriptionHint": "Optional. Maximum 250 characters.",
+            "types": {
+                "building": "Building",
+                "floor": "Floor",
+                "room": "Room",
+                "area": "Area",
+                "custom": "Custom"
+            },
+            "parents": {
+                "home": "Home",
+                "house": "House",
+                "floor1": "Floor 1",
+                "floor2": "Floor 2",
+                "garage": "Garage",
+                "workshop": "Workshop",
+                "outdoor": "Outdoor Area",
+                "livingRoom": "Living Room",
+                "kitchen": "Kitchen",
+                "bathroom": "Bathroom",
+                "garden": "Garden",
+                "recreation": "Recreation Area"
+            },
+            "iconTitle": "Zone Icon",
+            "iconDescription": "Choose an icon to represent this zone",
+            "photoTitle": "Cover Photo",
+            "photoDescription": "Add an optional photo for this zone",
+            "photoUpload": "Choose Photo",
+            "photoHint": "JPG, PNG or WebP",
+            "photoRemove": "Remove",
+            "notice": "Zone creation will be available when storage integration is implemented.",
+            "cancel": "Cancel",
+            "create": "Create Zone"
+        }
     },
     "pageMeta": {
         "dashboard": {
@@ -66,6 +139,10 @@
         "deviceAdd": {
             "title": "Add Device",
             "description": "Add a new device to your Smart Home system."
+        },
+        "zoneAdd": {
+            "title": "Add Zone",
+            "description": "Create a new zone in your home structure."
         },
         "network": {
             "title": "Network",
