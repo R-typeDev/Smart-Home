@@ -1,4 +1,4 @@
-
+﻿
 <section class="zones-page" aria-labelledby="zones-title">
 
     <header class="page-header">
@@ -58,8 +58,76 @@
         </button>
     </nav>
 
-    <section
-        class="zones-structure"
+    <section class="zones-plans" data-zones-panel="plans" hidden aria-labelledby="zones-plans-title">
+        <div class="zones-section-header zones-plans__header">
+            <div>
+                <h2 id="zones-plans-title">Visual Plans</h2>
+                <p>Floor plans and visual layouts of your spaces.</p>
+            </div>
+            <button class="zones-add-button" type="button" data-plan-add>
+                <span aria-hidden="true">+</span>
+                <span>Add Plan</span>
+            </button>
+        </div>
+
+        <div class="zones-plans__grid" data-plans-list>
+            <article class="zones-plan-card">
+                <div class="zones-plan-card__preview">
+                    <svg class="zones-floor-plan" viewBox="0 0 640 390" role="img" aria-label="Example floor plan with living room, kitchen, bathroom and hallway">
+                        <rect x="22" y="22" width="596" height="346" rx="3" class="plan-wall"/>
+                        <path d="M365 22 V190 H618 M365 190 V368 M22 235 H365 M190 235 V368" class="plan-wall"/>
+                        <path d="M365 190 H430 M475 190 H540" class="plan-door"/>
+                        <path d="M190 235 V285 M190 330 V368" class="plan-door"/>
+                        <text x="185" y="125" class="plan-label">Living Room</text>
+                        <text x="485" y="105" class="plan-label">Kitchen</text>
+                        <text x="105" y="305" class="plan-label">Bathroom</text>
+                        <text x="485" y="285" class="plan-label">Hallway</text>
+                        <rect x="65" y="55" width="110" height="42" rx="3" class="plan-furniture"/>
+                        <rect x="430" y="55" width="115" height="48" rx="3" class="plan-furniture"/>
+                        <rect x="65" y="270" width="70" height="45" rx="3" class="plan-furniture"/>
+                        <rect x="430" y="235" width="125" height="42" rx="3" class="plan-furniture"/>
+                    </svg>
+                </div>
+                <div class="zones-plan-card__details">
+                    <div>
+                        <strong>Floor 1</strong>
+                        <span>House · Example plan</span>
+                    </div>
+                    <span class="zones-plan-card__tag">Sample</span>
+                </div>
+            </article>
+        </div>
+
+        <form class="zones-plan-form" data-plan-form hidden>
+            <div class="zones-plan-form__backdrop" data-plan-cancel></div>
+            <div class="zones-plan-form__dialog" role="dialog" aria-modal="true" aria-labelledby="plan-form-title">
+                <h2 id="plan-form-title">Add Plan</h2>
+                <label>
+                    <span>Plan name</span>
+                    <input name="name" type="text" placeholder="e.g. Floor 1" required maxlength="80">
+                </label>
+                <label>
+                    <span>Zone</span>
+                    <select name="zone">
+                        <option>House</option>
+                        <option>Floor 1</option>
+                        <option>Floor 2</option>
+                        <option>Garage</option>
+                        <option>Workshop</option>
+                    </select>
+                </label>
+                <label>
+                    <span>Plan image</span>
+                    <input name="image" type="file" accept="image/*">
+                </label>
+                <div class="zones-plan-form__actions">
+                    <button class="zones-plan-button zones-plan-button--secondary" type="button" data-plan-cancel>Cancel</button>
+                    <button class="zones-plan-button" type="submit">Add Plan</button>
+                </div>
+            </div>
+        </form>
+    </section>
+    <section class="zones-structure" data-zones-panel="structure"
         aria-labelledby="zones-structure-title"
     >
 
@@ -295,3 +363,4 @@
     </section>
 
 </section>
+

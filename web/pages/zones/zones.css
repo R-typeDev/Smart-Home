@@ -391,3 +391,209 @@
         padding-left: 12px;
     }
 }
+
+/* Plans view */
+
+.zones-plans[hidden],
+.zones-structure[hidden],
+.zones-plan-form[hidden] {
+    display: none !important;
+}
+
+.zones-plans {
+    width: 100%;
+    min-width: 0;
+}
+
+.zones-plans__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.zones-plans__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 18px;
+}
+
+.zones-plan-card {
+    overflow: hidden;
+    min-width: 0;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+.zones-plan-card__preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 14px;
+    background: var(--color-background);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.zones-floor-plan {
+    display: block;
+    width: 100%;
+    max-height: 260px;
+}
+
+.zones-floor-plan .plan-wall {
+    fill: none;
+    stroke: var(--color-primary);
+    stroke-width: 8;
+    stroke-linejoin: round;
+}
+
+.zones-floor-plan .plan-door {
+    fill: none;
+    stroke: var(--color-surface);
+    stroke-width: 12;
+}
+
+.zones-floor-plan .plan-label {
+    fill: var(--color-text);
+    font-size: 17px;
+    text-anchor: middle;
+}
+
+.zones-floor-plan .plan-furniture {
+    fill: var(--color-border);
+    stroke: var(--color-muted);
+    stroke-width: 2;
+}
+
+.zones-plan-card__details {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 16px;
+}
+
+.zones-plan-card__details > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.zones-plan-card__details strong {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.zones-plan-card__details span {
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+.zones-plan-card__tag {
+    flex-shrink: 0;
+    padding: 4px 8px;
+    color: var(--color-primary);
+    background: var(--color-background);
+    border-radius: 5px;
+}
+
+.zones-plan-card__preview img {
+    display: block;
+    width: 100%;
+    max-height: 260px;
+    object-fit: contain;
+}
+
+.zones-plan-card__placeholder {
+    color: var(--color-muted);
+    font-size: 13px;
+}
+
+.zones-plan-form {
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+}
+
+.zones-plan-form__backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgb(0 0 0 / 45%);
+}
+
+.zones-plan-form__dialog {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: min(100%, 440px);
+    padding: 24px;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: 0 16px 48px rgb(0 0 0 / 18%);
+}
+
+.zones-plan-form__dialog h2 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.zones-plan-form__dialog label {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 13px;
+}
+
+.zones-plan-form__dialog input,
+.zones-plan-form__dialog select {
+    width: 100%;
+    min-height: 40px;
+    padding: 8px 10px;
+    color: var(--color-text);
+    background: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: 6px;
+}
+
+.zones-plan-form__actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 4px;
+}
+
+.zones-plan-button {
+    min-height: 38px;
+    padding: 8px 14px;
+    color: #fff;
+    background: var(--color-primary);
+    border: 1px solid var(--color-primary);
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.zones-plan-button--secondary {
+    color: var(--color-text);
+    background: transparent;
+    border-color: var(--color-border);
+}
+
+@media (max-width: 600px) {
+    .zones-plans__header {
+        flex-direction: column;
+    }
+
+    .zones-plan-form__dialog {
+        padding: 18px;
+    }
+}
