@@ -10,6 +10,7 @@
         "devices": "Devices",
         "network": "Network",
         "zones": "Zones",
+        "schedules": "Schedules",
         "integrations": "Integrations",
         "settings": "Settings"
     },
@@ -368,5 +369,65 @@
                 "details": "A configured temperature threshold has been reached. Check the current temperature and the relevant system settings."
             }
         }
-    }
+    },
+    "schedules": {
+        "title": "Schedules",
+        "subtitle": "Manage your routines and scheduled actions.",
+        "addSchedule": "Add Schedule",
+        "navigation": "Schedules navigation",
+        "tabs": {
+            "overview": "Overview",
+            "calendar": "Calendar",
+            "schedule": "Schedule",
+            "history": "History"
+        }
+    ,
+        "common": {
+            "today": "Today",
+            "upcoming": "Upcoming",
+            "days": {
+                "mon": "Mon",
+                "tue": "Tue",
+                "wed": "Wed",
+                "thu": "Thu",
+                "fri": "Fri",
+                "sat": "Sat",
+                "sun": "Sun"
+            },
+            "lighting": "Lighting",
+            "climate": "Climate",
+            "other": "Other"
+        },
+        "overview": {
+            "activeSchedules": "Active Schedules",
+            "currentlyEnabled": "Currently enabled",
+            "todaysActions": "Today's Actions",
+            "completedSoFar": "2 completed so far",
+            "paused": "Paused",
+            "temporarilyDisabled": "Temporarily disabled",
+            "executedThisWeek": "Executed This Week",
+            "acrossAllSchedules": "Across all schedules",
+            "upcomingActions": "Upcoming Actions",
+            "whatIsScheduledNext": "What is scheduled next",
+            "viewCalendar": "View calendar",
+            "morningLights": "Morning Lights",
+            "livingRoomTurnOnLights": "Living Room · Turn on lights",
+            "comfortTemperature": "Comfort Temperature",
+            "bedroomSetTemperature": "Bedroom · Set temperature to 22°C",
+            "eveningMode": "Evening Mode",
+            "wholeHouseEveningMode": "Whole House · Activate evening mode",
+            "nightLightsOff": "Night Lights Off",
+            "wholeHouseTurnOffLights": "Whole House · Turn off lights",
+            "thisWeek": "This Week",
+            "scheduledActivityOverview": "Scheduled activity overview",
+            "details": "Details",
+            "recentActivity": "Recent Activity",
+            "latestScheduleExecutions": "Latest schedule executions",
+            "viewHistory": "View history",
+            "livingRoomExecutedSuccessfully": "Living Room · Executed successfully",
+            "bedroomClimate": "Bedroom Climate",
+            "temperatureSetTo22": "Temperature set to 22°C",
+            "hallwayLightsOff": "Hallway Lights Off",
+            "executedSuccessfully": "Executed successfully"
+        }}
 }

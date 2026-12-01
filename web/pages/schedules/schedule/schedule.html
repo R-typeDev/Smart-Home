@@ -1,0 +1,370 @@
+
+<section class="schedules-page schedules-list-page">
+
+    <header class="page-header schedules-page__header">
+        <div>
+            <h1>Schedules</h1>
+            <p class="schedules-page__subtitle">
+                Manage your routines and scheduled actions.
+            </p>
+        </div>
+
+        <a
+            class="schedules-add-button"
+            href="/schedules/schedule"
+            data-route="/schedules/schedule"
+        >
+            <span aria-hidden="true">+</span>
+            Add Schedule
+        </a>
+    </header>
+
+    <nav class="schedules-nav" aria-label="Schedules navigation">
+
+        <a class="schedules-nav__item"
+           href="/schedules"
+           data-route="/schedules">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-range.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Overview</span>
+        </a>
+
+        <a class="schedules-nav__item"
+           href="/schedules/calendar"
+           data-route="/schedules/calendar">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-days.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Calendar</span>
+        </a>
+
+        <a class="schedules-nav__item is-active"
+           href="/schedules/schedule"
+           data-route="/schedules/schedule"
+           aria-current="page">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-fold.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Schedule</span>
+        </a>
+
+        <a class="schedules-nav__item"
+           href="/schedules/history"
+           data-route="/schedules/history">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-clock.svg" alt="" aria-hidden="true">
+            </span>
+            <span>History</span>
+        </a>
+
+    </nav>
+
+    <section class="schedule-list">
+
+        <div class="schedule-list__heading">
+            <div>
+                <h2>All Schedules</h2>
+                <p>View and manage your scheduled routines</p>
+            </div>
+
+            <div class="schedule-list__summary">
+                <span><strong id="schedule-total">8</strong> schedules</span>
+                <span class="schedule-list__summary-divider"></span>
+                <span><strong id="schedule-active-count">6</strong> active</span>
+            </div>
+        </div>
+
+        <div class="schedule-toolbar">
+
+            <label class="schedule-search">
+                <span class="schedule-search__icon" aria-hidden="true"></span>
+                <input
+                    id="schedule-search"
+                    type="search"
+                    placeholder="Search schedules..."
+                    autocomplete="off"
+                    aria-label="Search schedules"
+                >
+            </label>
+
+            <div class="schedule-filters" role="group" aria-label="Filter schedules">
+                <button class="schedule-filter is-active"
+                        type="button"
+                        data-filter="all"
+                        aria-pressed="true">
+                    All
+                    <span>8</span>
+                </button>
+
+                <button class="schedule-filter"
+                        type="button"
+                        data-filter="active"
+                        aria-pressed="false">
+                    Active
+                    <span>6</span>
+                </button>
+
+                <button class="schedule-filter"
+                        type="button"
+                        data-filter="paused"
+                        aria-pressed="false">
+                    Paused
+                    <span>2</span>
+                </button>
+            </div>
+
+        </div>
+
+        <div class="schedule-table">
+
+            <div class="schedule-table__header">
+                <span>Schedule</span>
+                <span>Next run</span>
+                <span>Repeat</span>
+                <span>Status</span>
+                <span class="schedule-table__header-control">Enabled</span>
+            </div>
+
+            <div class="schedule-items" id="schedule-items">
+
+                <article class="schedule-item" data-status="active">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--lighting">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Morning Lights</h3>
+                            <p>Living Room · Turn on lights</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>07:00 AM</strong>
+                        <span>Tomorrow</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Every day</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--active">Active</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" checked aria-label="Enable Morning Lights">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="active">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--climate">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Comfort Temperature</h3>
+                            <p>Bedroom · Set temperature to 22°C</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>08:30 AM</strong>
+                        <span>Tomorrow</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Mon – Fri</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--active">Active</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" checked aria-label="Enable Comfort Temperature">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="active">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--security">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Evening Mode</h3>
+                            <p>Whole House · Activate evening mode</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>06:00 PM</strong>
+                        <span>Today</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Every day</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--active">Active</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" checked aria-label="Enable Evening Mode">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="active">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--lighting">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Night Lights Off</h3>
+                            <p>Whole House · Turn off lights</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>11:00 PM</strong>
+                        <span>Today</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Every day</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--active">Active</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" checked aria-label="Enable Night Lights Off">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="active">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--climate">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Morning Heating</h3>
+                            <p>Bathroom · Set temperature to 24°C</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>06:30 AM</strong>
+                        <span>Tomorrow</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Mon – Fri</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--active">Active</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" checked aria-label="Enable Morning Heating">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="active">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--other">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Garden Watering</h3>
+                            <p>Garden · Start watering</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>07:30 AM</strong>
+                        <span>Saturday</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Mon · Wed · Sat</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--active">Active</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" checked aria-label="Enable Garden Watering">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="paused">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--lighting">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Hallway Lights</h3>
+                            <p>Hallway · Turn on lights</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>07:00 PM</strong>
+                        <span>Not scheduled</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Every day</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--paused">Paused</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" aria-label="Enable Hallway Lights">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+                <article class="schedule-item" data-status="paused">
+                    <div class="schedule-item__main">
+                        <span class="schedule-item__icon schedule-item__icon--other">
+                            <span></span>
+                        </span>
+                        <div class="schedule-item__info">
+                            <h3>Weekend Mode</h3>
+                            <p>Whole House · Activate weekend mode</p>
+                        </div>
+                    </div>
+                    <div class="schedule-item__next">
+                        <strong>—</strong>
+                        <span>Not scheduled</span>
+                    </div>
+                    <div class="schedule-item__repeat">
+                        <span>Saturday – Sunday</span>
+                    </div>
+                    <div class="schedule-item__status">
+                        <span class="schedule-status schedule-status--paused">Paused</span>
+                    </div>
+                    <div class="schedule-item__control">
+                        <label class="schedule-switch">
+                            <input type="checkbox" aria-label="Enable Weekend Mode">
+                            <span class="schedule-switch__track"></span>
+                        </label>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="schedule-empty" id="schedule-empty" hidden>
+                <strong>No schedules found</strong>
+                <p>Try changing your search or filter.</p>
+            </div>
+
+        </div>
+
+        <div class="schedule-list__footer">
+            <span id="schedule-visible-count">Showing 8 of 8 schedules</span>
+        </div>
+
+    </section>
+
+</section>

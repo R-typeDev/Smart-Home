@@ -80,6 +80,34 @@ const pages = {
         css: "/pages/zones/add-zone/add-zone.css"
     },
 
+    "/schedules": {
+        name: "schedule-overview",
+        html: "/pages/Schedules/overview/overview.html",
+        js: "/pages/Schedules/overview/overview.js",
+        css: "/pages/Schedules/overview/overview.css"
+    },
+
+    "/schedules/calendar": {
+        name: "schedule-calendar",
+        html: "/pages/Schedules/calendar/calendar.html",
+        js: "/pages/Schedules/calendar/calendar.js",
+        css: "/pages/Schedules/calendar/calendar.css"
+    },
+
+    "/schedules/schedule": {
+        name: "schedule-list",
+        html: "/pages/Schedules/schedule/schedule.html",
+        js: "/pages/Schedules/schedule/schedule.js",
+        css: "/pages/Schedules/schedule/schedule.css"
+    },
+
+    "/schedules/history": {
+        name: "schedule-history",
+        html: "/pages/Schedules/history/history.html",
+        js: "/pages/Schedules/history/history.js",
+        css: "/pages/Schedules/history/history.css"
+    },
+
     "/integrations": {
         name: "integrations",
         html: "/pages/integrations/integrations.html",
@@ -265,7 +293,13 @@ async function navigate(path, updateHistory = true) {
     }
 
     document.querySelectorAll("a[data-route]").forEach((link) => {
-        if (link.dataset.route === route.path) {
+        const linkRoute = link.dataset.route;
+
+        const isActive = linkRoute === route.path ||
+            (linkRoute === "/schedules" &&
+                route.path.startsWith("/schedules/"));
+
+        if (isActive) {
             link.setAttribute("aria-current", "page");
         } else {
             link.removeAttribute("aria-current");

@@ -1,0 +1,326 @@
+
+<section class="schedules-page schedules-overview">
+
+    <header class="page-header schedules-page__header">
+        <div>
+            <h1 data-i18n="schedules.title">Schedules</h1>
+            <p class="schedules-page__subtitle" data-i18n="schedules.subtitle">
+                Manage your routines and scheduled actions.
+            </p>
+        </div>
+
+        <a
+            class="schedules-add-button"
+            href="/schedules/schedule"
+            data-route="/schedules/schedule"
+        >
+            <span aria-hidden="true">+</span>
+            <span data-i18n="schedules.addSchedule">Add Schedule</span>
+        </a>
+    </header>
+
+    <nav class="schedules-nav" aria-label="Schedules navigation">
+
+        <a
+            class="schedules-nav__item is-active"
+            href="/schedules"
+            data-route="/schedules"
+            aria-current="page"
+        >
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-range.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="schedules.tabs.overview">Overview</span>
+        </a>
+
+        <a
+            class="schedules-nav__item"
+            href="/schedules/calendar"
+            data-route="/schedules/calendar"
+        >
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-days.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="schedules.tabs.calendar">Calendar</span>
+        </a>
+
+        <a
+            class="schedules-nav__item"
+            href="/schedules/schedule"
+            data-route="/schedules/schedule"
+        >
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-fold.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="schedules.tabs.schedule">Schedule</span>
+        </a>
+
+        <a
+            class="schedules-nav__item"
+            href="/schedules/history"
+            data-route="/schedules/history"
+        >
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-clock.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="schedules.tabs.history">History</span>
+        </a>
+
+    </nav>
+
+    <section class="schedules-stats" aria-label="Schedule statistics">
+
+        <article class="schedule-stat-card">
+            <div class="schedule-stat-card__top">
+                <span class="schedule-stat-card__label" data-i18n="schedules.overview.activeSchedules">Active Schedules</span>
+                <span class="schedule-stat-card__icon schedule-stat-card__icon--active">
+                    <img src="/assets/icons/calendar-range.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="schedule-stat-card__value">12</div>
+            <div class="schedule-stat-card__note" data-i18n="schedules.overview.currentlyEnabled">Currently enabled</div>
+        </article>
+
+        <article class="schedule-stat-card">
+            <div class="schedule-stat-card__top">
+                <span class="schedule-stat-card__label" data-i18n="schedules.overview.todaysActions">Today's Actions</span>
+                <span class="schedule-stat-card__icon schedule-stat-card__icon--today">
+                    <img src="/assets/icons/calendar-days.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="schedule-stat-card__value">8</div>
+            <div class="schedule-stat-card__note" data-i18n="schedules.overview.completedSoFar">2 completed so far</div>
+        </article>
+
+        <article class="schedule-stat-card">
+            <div class="schedule-stat-card__top">
+                <span class="schedule-stat-card__label" data-i18n="schedules.overview.paused">Paused</span>
+                <span class="schedule-stat-card__icon schedule-stat-card__icon--paused">
+                    <img src="/assets/icons/calendar-fold.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="schedule-stat-card__value">3</div>
+            <div class="schedule-stat-card__note" data-i18n="schedules.overview.temporarilyDisabled">Temporarily disabled</div>
+        </article>
+
+        <article class="schedule-stat-card">
+            <div class="schedule-stat-card__top">
+                <span class="schedule-stat-card__label" data-i18n="schedules.overview.executedThisWeek">Executed This Week</span>
+                <span class="schedule-stat-card__icon schedule-stat-card__icon--executed">
+                    <img src="/assets/icons/calendar-clock.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="schedule-stat-card__value">46</div>
+            <div class="schedule-stat-card__note" data-i18n="schedules.overview.acrossAllSchedules">Across all schedules</div>
+        </article>
+
+    </section>
+
+    <div class="schedules-overview__grid">
+
+        <section class="schedules-panel schedules-upcoming">
+            <div class="schedules-panel__header">
+                <div>
+                    <h2 data-i18n="schedules.overview.upcomingActions">Upcoming Actions</h2>
+                    <p data-i18n="schedules.overview.whatIsScheduledNext">What is scheduled next</p>
+                </div>
+                <a href="/schedules/calendar" data-route="/schedules/calendar" data-i18n="schedules.overview.viewCalendar">
+                    View calendar
+                </a>
+            </div>
+
+            <div class="upcoming-list">
+
+                <article class="upcoming-item">
+                    <div class="upcoming-item__time">
+                        <strong>07:00</strong>
+                        <span data-i18n="schedules.common.today">Today</span>
+                    </div>
+                    <div class="upcoming-item__indicator upcoming-item__indicator--lighting"></div>
+                    <div class="upcoming-item__content">
+                        <h3 data-i18n="schedules.overview.morningLights">Morning Lights</h3>
+                        <p data-i18n="schedules.overview.livingRoomTurnOnLights">Living Room · Turn on lights</p>
+                    </div>
+                    <span class="upcoming-item__status" data-i18n="schedules.common.upcoming">Upcoming</span>
+                </article>
+
+                <article class="upcoming-item">
+                    <div class="upcoming-item__time">
+                        <strong>08:30</strong>
+                        <span data-i18n="schedules.common.today">Today</span>
+                    </div>
+                    <div class="upcoming-item__indicator upcoming-item__indicator--climate"></div>
+                    <div class="upcoming-item__content">
+                        <h3 data-i18n="schedules.overview.comfortTemperature">Comfort Temperature</h3>
+                        <p data-i18n="schedules.overview.bedroomSetTemperature">Bedroom · Set temperature to 22°C</p>
+                    </div>
+                    <span class="upcoming-item__status" data-i18n="schedules.common.upcoming">Upcoming</span>
+                </article>
+
+                <article class="upcoming-item">
+                    <div class="upcoming-item__time">
+                        <strong>18:00</strong>
+                        <span data-i18n="schedules.common.today">Today</span>
+                    </div>
+                    <div class="upcoming-item__indicator upcoming-item__indicator--security"></div>
+                    <div class="upcoming-item__content">
+                        <h3 data-i18n="schedules.overview.eveningMode">Evening Mode</h3>
+                        <p data-i18n="schedules.overview.wholeHouseEveningMode">Whole House · Activate evening mode</p>
+                    </div>
+                    <span class="upcoming-item__status" data-i18n="schedules.common.upcoming">Upcoming</span>
+                </article>
+
+                <article class="upcoming-item">
+                    <div class="upcoming-item__time">
+                        <strong>23:00</strong>
+                        <span data-i18n="schedules.common.today">Today</span>
+                    </div>
+                    <div class="upcoming-item__indicator upcoming-item__indicator--lighting"></div>
+                    <div class="upcoming-item__content">
+                        <h3 data-i18n="schedules.overview.nightLightsOff">Night Lights Off</h3>
+                        <p data-i18n="schedules.overview.wholeHouseTurnOffLights">Whole House · Turn off lights</p>
+                    </div>
+                    <span class="upcoming-item__status" data-i18n="schedules.common.upcoming">Upcoming</span>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="schedules-panel schedules-weekly">
+            <div class="schedules-panel__header">
+                <div>
+                    <h2 data-i18n="schedules.overview.thisWeek">This Week</h2>
+                    <p data-i18n="schedules.overview.scheduledActivityOverview">Scheduled activity overview</p>
+                </div>
+                <a href="/schedules/calendar" data-route="/schedules/calendar" data-i18n="schedules.overview.details">
+                    Details
+                </a>
+            </div>
+
+            <div class="weekly-overview">
+                <div class="weekly-overview__days">
+                    <div class="weekly-day">
+                        <span data-i18n="schedules.common.days.mon">Mon</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 42%"></i>
+                            <i style="height: 68%"></i>
+                            <i style="height: 30%"></i>
+                        </div>
+                        <strong>8</strong>
+                    </div>
+
+                    <div class="weekly-day">
+                        <span data-i18n="schedules.common.days.tue">Tue</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 58%"></i>
+                            <i style="height: 82%"></i>
+                            <i style="height: 38%"></i>
+                        </div>
+                        <strong>11</strong>
+                    </div>
+
+                    <div class="weekly-day">
+                        <span data-i18n="schedules.common.days.wed">Wed</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 48%"></i>
+                            <i style="height: 72%"></i>
+                            <i style="height: 44%"></i>
+                        </div>
+                        <strong>9</strong>
+                    </div>
+
+                    <div class="weekly-day weekly-day--today">
+                        <span data-i18n="schedules.common.days.thu">Thu</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 35%"></i>
+                            <i style="height: 60%"></i>
+                            <i style="height: 25%"></i>
+                        </div>
+                        <strong>8</strong>
+                    </div>
+
+                    <div class="weekly-day">
+                        <span data-i18n="schedules.common.days.fri">Fri</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 65%"></i>
+                            <i style="height: 90%"></i>
+                            <i style="height: 52%"></i>
+                        </div>
+                        <strong>12</strong>
+                    </div>
+
+                    <div class="weekly-day">
+                        <span data-i18n="schedules.common.days.sat">Sat</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 30%"></i>
+                            <i style="height: 55%"></i>
+                            <i style="height: 25%"></i>
+                        </div>
+                        <strong>6</strong>
+                    </div>
+
+                    <div class="weekly-day">
+                        <span data-i18n="schedules.common.days.sun">Sun</span>
+                        <div class="weekly-day__bars">
+                            <i style="height: 38%"></i>
+                            <i style="height: 48%"></i>
+                            <i style="height: 20%"></i>
+                        </div>
+                        <strong>7</strong>
+                    </div>
+                </div>
+
+                <div class="weekly-overview__legend">
+                    <span><i class="legend-dot legend-dot--lighting"></i> <span data-i18n="schedules.common.lighting">Lighting</span></span>
+                    <span><i class="legend-dot legend-dot--climate"></i> <span data-i18n="schedules.common.climate">Climate</span></span>
+                    <span><i class="legend-dot legend-dot--other"></i> <span data-i18n="schedules.common.other">Other</span></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="schedules-panel schedules-activity">
+            <div class="schedules-panel__header">
+                <div>
+                    <h2 data-i18n="schedules.overview.recentActivity">Recent Activity</h2>
+                    <p data-i18n="schedules.overview.latestScheduleExecutions">Latest schedule executions</p>
+                </div>
+                <a href="/schedules/history" data-route="/schedules/history" data-i18n="schedules.overview.viewHistory">
+                    View history
+                </a>
+            </div>
+
+            <div class="activity-list">
+
+                <article class="activity-item">
+                    <span class="activity-item__mark activity-item__mark--success">✓</span>
+                    <div class="activity-item__content">
+                        <h3 data-i18n="schedules.overview.morningLights">Morning Lights</h3>
+                        <p data-i18n="schedules.overview.livingRoomExecutedSuccessfully">Living Room · Executed successfully</p>
+                    </div>
+                    <time>07:00</time>
+                </article>
+
+                <article class="activity-item">
+                    <span class="activity-item__mark activity-item__mark--success">✓</span>
+                    <div class="activity-item__content">
+                        <h3 data-i18n="schedules.overview.bedroomClimate">Bedroom Climate</h3>
+                        <p data-i18n="schedules.overview.temperatureSetTo22">Temperature set to 22°C</p>
+                    </div>
+                    <time>06:30</time>
+                </article>
+
+                <article class="activity-item">
+                    <span class="activity-item__mark activity-item__mark--success">✓</span>
+                    <div class="activity-item__content">
+                        <h3 data-i18n="schedules.overview.hallwayLightsOff">Hallway Lights Off</h3>
+                        <p data-i18n="schedules.overview.executedSuccessfully">Executed successfully</p>
+                    </div>
+                    <time>00:15</time>
+                </article>
+
+            </div>
+        </section>
+
+    </div>
+
+</section>

@@ -1,0 +1,184 @@
+
+<section class="schedules-page schedules-history">
+
+    <header class="page-header schedules-page__header">
+        <div>
+            <h1>Schedules</h1>
+            <p class="schedules-page__subtitle">
+                Review scheduled actions and execution history.
+            </p>
+        </div>
+
+        <a
+            class="schedules-add-button"
+            href="/schedules/schedule"
+            data-route="/schedules/schedule"
+        >
+            <span aria-hidden="true">+</span>
+            Add Schedule
+        </a>
+    </header>
+
+    <nav class="schedules-nav" aria-label="Schedules navigation">
+
+        <a class="schedules-nav__item"
+           href="/schedules"
+           data-route="/schedules">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-range.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Overview</span>
+        </a>
+
+        <a class="schedules-nav__item"
+           href="/schedules/calendar"
+           data-route="/schedules/calendar">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-days.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Calendar</span>
+        </a>
+
+        <a class="schedules-nav__item"
+           href="/schedules/schedule"
+           data-route="/schedules/schedule">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-fold.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Schedule</span>
+        </a>
+
+        <a class="schedules-nav__item is-active"
+           href="/schedules/history"
+           data-route="/schedules/history"
+           aria-current="page">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-clock.svg" alt="" aria-hidden="true">
+            </span>
+            <span>History</span>
+        </a>
+
+    </nav>
+
+    <main class="history-content">
+
+        <section class="history-stats">
+
+            <article class="history-stat-card">
+                <div class="history-stat-card__top">
+                    <span class="history-stat-card__label">Total Executions</span>
+                    <span class="history-stat-card__icon history-stat-card__icon--total">↻</span>
+                </div>
+                <div class="history-stat-card__value" id="history-total">0</div>
+                <div class="history-stat-card__description">Recorded executions</div>
+            </article>
+
+            <article class="history-stat-card">
+                <div class="history-stat-card__top">
+                    <span class="history-stat-card__label">Successful</span>
+                    <span class="history-stat-card__icon history-stat-card__icon--success">✓</span>
+                </div>
+                <div class="history-stat-card__value" id="history-successful">0</div>
+                <div class="history-stat-card__description">Completed successfully</div>
+            </article>
+
+            <article class="history-stat-card">
+                <div class="history-stat-card__top">
+                    <span class="history-stat-card__label">Failed</span>
+                    <span class="history-stat-card__icon history-stat-card__icon--failed">!</span>
+                </div>
+                <div class="history-stat-card__value" id="history-failed">0</div>
+                <div class="history-stat-card__description">Execution errors</div>
+            </article>
+
+            <article class="history-stat-card">
+                <div class="history-stat-card__top">
+                    <span class="history-stat-card__label">Skipped</span>
+                    <span class="history-stat-card__icon history-stat-card__icon--skipped">−</span>
+                </div>
+                <div class="history-stat-card__value" id="history-skipped">0</div>
+                <div class="history-stat-card__description">Skipped executions</div>
+            </article>
+
+        </section>
+
+        <section class="history-panel">
+
+            <div class="history-panel__header">
+                <div>
+                    <h2>Execution History</h2>
+                    <p>Track the results of your scheduled actions.</p>
+                </div>
+
+                <span class="history-record-count" id="history-record-count">
+                    0 records
+                </span>
+            </div>
+
+            <div class="history-toolbar">
+
+                <label class="history-search">
+                    <span class="history-search__icon">⌕</span>
+                    <input
+                        type="search"
+                        id="history-search"
+                        placeholder="Search schedules..."
+                        autocomplete="off"
+                    >
+                </label>
+
+                <div class="history-filters">
+
+                    <select id="history-result-filter" aria-label="Filter by result">
+                        <option value="all">All results</option>
+                        <option value="success">Successful</option>
+                        <option value="failed">Failed</option>
+                        <option value="skipped">Skipped</option>
+                    </select>
+
+                    <select id="history-period-filter" aria-label="Filter by period">
+                        <option value="all">All time</option>
+                        <option value="7">Last 7 days</option>
+                        <option value="30">Last 30 days</option>
+                    </select>
+
+                </div>
+
+            </div>
+
+            <div class="history-table-wrapper">
+
+                <table class="history-table">
+
+                    <thead>
+                        <tr>
+                            <th>Schedule</th>
+                            <th>Action</th>
+                            <th>Date & Time</th>
+                            <th>Duration</th>
+                            <th>Result</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="history-table-body">
+                    </tbody>
+
+                </table>
+
+                <div class="history-empty" id="history-empty" hidden>
+                    <div class="history-empty__icon">⌕</div>
+                    <h3>No executions found</h3>
+                    <p>Try changing your search or filters.</p>
+                </div>
+
+            </div>
+
+            <div class="history-panel__footer">
+                <span id="history-showing">Showing 0 records</span>
+            </div>
+
+        </section>
+
+    </main>
+
+</section>

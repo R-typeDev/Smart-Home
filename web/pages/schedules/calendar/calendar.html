@@ -1,0 +1,157 @@
+
+<section class="schedules-page schedules-calendar">
+
+    <header class="page-header schedules-page__header">
+        <div>
+            <h1>Schedules</h1>
+            <p class="schedules-page__subtitle">
+                View and manage your scheduled activities.
+            </p>
+        </div>
+
+        <a
+            class="schedules-add-button"
+            href="/schedules/schedule"
+            data-route="/schedules/schedule"
+        >
+            <span aria-hidden="true">+</span>
+            Add Schedule
+        </a>
+    </header>
+
+    <nav class="schedules-nav" aria-label="Schedules navigation">
+
+        <a class="schedules-nav__item" href="/schedules" data-route="/schedules">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-range.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Overview</span>
+        </a>
+
+        <a
+            class="schedules-nav__item is-active"
+            href="/schedules/calendar"
+            data-route="/schedules/calendar"
+            aria-current="page"
+        >
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-days.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Calendar</span>
+        </a>
+
+        <a class="schedules-nav__item" href="/schedules/schedule" data-route="/schedules/schedule">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-fold.svg" alt="" aria-hidden="true">
+            </span>
+            <span>Schedule</span>
+        </a>
+
+        <a class="schedules-nav__item" href="/schedules/history" data-route="/schedules/history">
+            <span class="schedules-nav__icon">
+                <img src="/assets/icons/calendar-clock.svg" alt="" aria-hidden="true">
+            </span>
+            <span>History</span>
+        </a>
+
+    </nav>
+
+    <div class="calendar-toolbar">
+        <div class="calendar-toolbar__heading">
+            <h2>Calendar</h2>
+            <p>Scheduled activities at a glance</p>
+        </div>
+
+        <div class="calendar-toolbar__controls">
+            <button class="calendar-today-button" type="button" data-calendar-today>
+                Today
+            </button>
+
+            <div class="calendar-month-controls">
+                <button
+                    class="calendar-icon-button"
+                    type="button"
+                    data-calendar-prev
+                    aria-label="Previous month"
+                >
+                    <span aria-hidden="true">‹</span>
+                </button>
+
+                <button
+                    class="calendar-icon-button"
+                    type="button"
+                    data-calendar-next
+                    aria-label="Next month"
+                >
+                    <span aria-hidden="true">›</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="calendar-layout">
+
+        <section class="calendar-panel" aria-label="Monthly schedule calendar">
+            <div class="calendar-month-heading">
+                <h3 data-calendar-month>December 2026</h3>
+                <span data-calendar-count>0 scheduled actions</span>
+            </div>
+
+            <div class="calendar-weekdays" aria-hidden="true">
+                <span>Mon</span>
+                <span>Tue</span>
+                <span>Wed</span>
+                <span>Thu</span>
+                <span>Fri</span>
+                <span>Sat</span>
+                <span>Sun</span>
+            </div>
+
+            <div class="calendar-grid" data-calendar-grid aria-label="Calendar days">
+            </div>
+
+            <div class="calendar-legend">
+                <span><i class="calendar-legend__dot calendar-legend__dot--lighting"></i> Lighting</span>
+                <span><i class="calendar-legend__dot calendar-legend__dot--climate"></i> Climate</span>
+                <span><i class="calendar-legend__dot calendar-legend__dot--security"></i> Security</span>
+                <span><i class="calendar-legend__dot calendar-legend__dot--other"></i> Other</span>
+            </div>
+        </section>
+
+        <aside class="calendar-agenda">
+            <section class="calendar-agenda__panel">
+                <div class="calendar-agenda__header">
+                    <div>
+                        <span class="calendar-agenda__eyebrow">Selected day</span>
+                        <h3 data-calendar-selected-date>Today</h3>
+                    </div>
+                    <span class="calendar-agenda__count" data-calendar-selected-count>0</span>
+                </div>
+
+                <div class="calendar-agenda__list" data-calendar-agenda>
+                </div>
+            </section>
+
+            <section class="calendar-summary">
+                <h3>Month summary</h3>
+
+                <div class="calendar-summary__row">
+                    <span>Total actions</span>
+                    <strong data-calendar-total>0</strong>
+                </div>
+
+                <div class="calendar-summary__row">
+                    <span>Days with activity</span>
+                    <strong data-calendar-active-days>0</strong>
+                </div>
+
+                <div class="calendar-summary__row">
+                    <span>Selected date</span>
+                    <strong data-calendar-summary-date>—</strong>
+                </div>
+            </section>
+        </aside>
+
+    </div>
+
+</section>

@@ -10,6 +10,7 @@
         "devices": "Устройства",
         "network": "Сеть",
         "zones": "Зоны",
+        "schedules": "Расписания",
         "integrations": "Интеграции",
         "settings": "Настройки"
     },
@@ -368,5 +369,65 @@
                 "details": "Достигнут установленный температурный порог. Проверьте текущую температуру и соответствующие настройки системы."
             }
         }
-    }
+    },
+    "schedules": {
+        "title": "Расписания",
+        "subtitle": "Управление сценариями и запланированными действиями.",
+        "addSchedule": "Добавить расписание",
+        "navigation": "Навигация по расписаниям",
+        "tabs": {
+            "overview": "Обзор",
+            "calendar": "Календарь",
+            "schedule": "Расписание",
+            "history": "История"
+        }
+    ,
+        "common": {
+            "today": "Сегодня",
+            "upcoming": "Предстоит",
+            "days": {
+                "mon": "Пн",
+                "tue": "Вт",
+                "wed": "Ср",
+                "thu": "Чт",
+                "fri": "Пт",
+                "sat": "Сб",
+                "sun": "Вс"
+            },
+            "lighting": "Освещение",
+            "climate": "Климат",
+            "other": "Другое"
+        },
+        "overview": {
+            "activeSchedules": "Активные расписания",
+            "currentlyEnabled": "Сейчас включено",
+            "todaysActions": "Действия на сегодня",
+            "completedSoFar": "Выполнено: 2",
+            "paused": "Приостановлено",
+            "temporarilyDisabled": "Временно отключено",
+            "executedThisWeek": "Выполнено за неделю",
+            "acrossAllSchedules": "По всем расписаниям",
+            "upcomingActions": "Предстоящие действия",
+            "whatIsScheduledNext": "Что запланировано дальше",
+            "viewCalendar": "Открыть календарь",
+            "morningLights": "Утреннее освещение",
+            "livingRoomTurnOnLights": "Гостиная · Включить освещение",
+            "comfortTemperature": "Комфортная температура",
+            "bedroomSetTemperature": "Спальня · Установить температуру 22°C",
+            "eveningMode": "Вечерний режим",
+            "wholeHouseEveningMode": "Весь дом · Активировать вечерний режим",
+            "nightLightsOff": "Ночное отключение света",
+            "wholeHouseTurnOffLights": "Весь дом · Выключить освещение",
+            "thisWeek": "На этой неделе",
+            "scheduledActivityOverview": "Обзор запланированных действий",
+            "details": "Подробнее",
+            "recentActivity": "Последние действия",
+            "latestScheduleExecutions": "Последние выполнения расписаний",
+            "viewHistory": "Открыть историю",
+            "livingRoomExecutedSuccessfully": "Гостиная · Успешно выполнено",
+            "bedroomClimate": "Климат в спальне",
+            "temperatureSetTo22": "Температура установлена на 22°C",
+            "hallwayLightsOff": "Освещение в коридоре выключено",
+            "executedSuccessfully": "Успешно выполнено"
+        }}
 }
