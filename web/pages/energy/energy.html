@@ -1,0 +1,313 @@
+<section class="energy-page">
+
+    <header class="page-header energy-page__header">
+        <div>
+            <h1 data-i18n="energy.title">Energy</h1>
+            <p class="energy-page__subtitle" data-i18n="energy.subtitle">
+                Monitor and understand your home's energy consumption.
+            </p>
+        </div>
+
+        <span class="energy-demo-label" data-i18n="energy.demo">
+            Demo data
+        </span>
+    </header>
+
+    <section class="energy-stats" aria-label="Energy statistics">
+
+        <article class="energy-stat-card">
+            <div class="energy-stat-card__top">
+                <span data-i18n="energy.stats.today">Today's Consumption</span>
+                <span class="energy-stat-card__icon energy-stat-card__icon--green">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M13 2 3 14h8l-1 8 11-12h-8l1-8Z"/>
+                    </svg>
+                </span>
+            </div>
+            <div class="energy-stat-card__value">
+                <strong>8.6</strong>
+                <span>kWh</span>
+            </div>
+            <p class="energy-stat-card__note" data-i18n="energy.stats.todayNote">
+                Illustrative daily usage
+            </p>
+        </article>
+
+        <article class="energy-stat-card">
+            <div class="energy-stat-card__top">
+                <span data-i18n="energy.stats.power">Current Power</span>
+                <span class="energy-stat-card__icon energy-stat-card__icon--blue">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M13 2 3 14h8l-1 8 11-12h-8l1-8Z"/>
+                    </svg>
+                </span>
+            </div>
+            <div class="energy-stat-card__value">
+                <strong>420</strong>
+                <span>W</span>
+            </div>
+            <p class="energy-stat-card__note" data-i18n="energy.stats.powerNote">
+                Example power reading
+            </p>
+        </article>
+
+        <article class="energy-stat-card">
+            <div class="energy-stat-card__top">
+                <span data-i18n="energy.stats.month">This Month</span>
+                <span class="energy-stat-card__icon energy-stat-card__icon--purple">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="4" width="18" height="17" rx="2"/>
+                        <path d="M16 2v4M8 2v4M3 10h18"/>
+                    </svg>
+                </span>
+            </div>
+            <div class="energy-stat-card__value">
+                <strong>186.4</strong>
+                <span>kWh</span>
+            </div>
+            <p class="energy-stat-card__note" data-i18n="energy.stats.monthNote">
+                Illustrative monthly usage
+            </p>
+        </article>
+
+        <article class="energy-stat-card">
+            <div class="energy-stat-card__top">
+                <span data-i18n="energy.stats.cost">Estimated Cost</span>
+                <span class="energy-stat-card__icon energy-stat-card__icon--orange">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+                </span>
+            </div>
+            <div class="energy-stat-card__value">
+                <strong>1,024</strong>
+                <span>₽</span>
+            </div>
+            <p class="energy-stat-card__note" data-i18n="energy.stats.costNote">
+                Example cost for this month
+            </p>
+        </article>
+
+    </section>
+
+    <section class="energy-main-grid">
+
+        <article class="energy-panel energy-chart-panel">
+            <div class="energy-panel__header">
+                <div>
+                    <h2 data-i18n="energy.chart.title">Energy Consumption</h2>
+                    <p data-i18n="energy.chart.description">
+                        Consumption over time
+                    </p>
+                </div>
+
+                <div class="energy-period-switch" role="group" aria-label="Chart period">
+                    <button type="button" class="is-active" data-period="day"
+                        data-i18n="energy.chart.day" aria-pressed="true">Day</button>
+                    <button type="button" data-period="week"
+                        data-i18n="energy.chart.week" aria-pressed="false">Week</button>
+                    <button type="button" data-period="month"
+                        data-i18n="energy.chart.month" aria-pressed="false">Month</button>
+                </div>
+            </div>
+
+            <div class="energy-chart-summary">
+                <strong id="energy-chart-total">8.6 kWh</strong>
+                <span id="energy-chart-period" data-i18n="energy.chart.today">
+                    Today
+                </span>
+            </div>
+
+            <div class="energy-chart">
+                <div class="energy-chart__y-axis" aria-hidden="true">
+                    <span>3 kWh</span>
+                    <span>2 kWh</span>
+                    <span>1 kWh</span>
+                    <span>0</span>
+                </div>
+
+                <div class="energy-chart__plot">
+                    <svg
+                        id="energy-consumption-chart"
+                        viewBox="0 0 720 240"
+                        preserveAspectRatio="none"
+                        role="img"
+                        aria-label="Illustrative energy consumption chart"
+                    >
+                        <defs>
+                            <linearGradient id="energy-chart-fill" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0%" stop-color="#168a68" stop-opacity=".22"/>
+                                <stop offset="100%" stop-color="#168a68" stop-opacity=".015"/>
+                            </linearGradient>
+                        </defs>
+
+                        <line x1="0" y1="20" x2="720" y2="20" class="energy-chart__grid"/>
+                        <line x1="0" y1="85" x2="720" y2="85" class="energy-chart__grid"/>
+                        <line x1="0" y1="150" x2="720" y2="150" class="energy-chart__grid"/>
+                        <line x1="0" y1="215" x2="720" y2="215" class="energy-chart__grid"/>
+
+                        <polygon
+                            id="energy-chart-area"
+                            points="0,170 90,150 180,165 270,105 360,125 450,65 540,95 630,45 720,85 720,215 0,215"
+                            class="energy-chart__area"
+                        />
+
+                        <polyline
+                            id="energy-chart-line"
+                            points="0,170 90,150 180,165 270,105 360,125 450,65 540,95 630,45 720,85"
+                            class="energy-chart__line"
+                        />
+                    </svg>
+
+                    <div class="energy-chart__x-axis" id="energy-chart-labels">
+                        <span>00:00</span>
+                        <span>03:00</span>
+                        <span>06:00</span>
+                        <span>09:00</span>
+                        <span>12:00</span>
+                        <span>15:00</span>
+                        <span>18:00</span>
+                        <span>21:00</span>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <article class="energy-panel energy-breakdown-panel">
+            <div class="energy-panel__header">
+                <div>
+                    <h2 data-i18n="energy.breakdown.title">Consumption Breakdown</h2>
+                    <p data-i18n="energy.breakdown.description">
+                        Estimated distribution by category
+                    </p>
+                </div>
+            </div>
+
+            <div class="energy-breakdown-total">
+                <strong>8.6 kWh</strong>
+                <span data-i18n="energy.breakdown.today">Today</span>
+            </div>
+
+            <div class="energy-breakdown-list">
+
+                <div class="energy-breakdown-item">
+                    <div class="energy-breakdown-item__heading">
+                        <span>
+                            <i class="energy-category-dot energy-category-dot--lighting"></i>
+                            <span data-i18n="energy.categories.lighting">Lighting</span>
+                        </span>
+                        <strong>2.1 kWh</strong>
+                    </div>
+                    <div class="energy-breakdown-bar">
+                        <span class="energy-breakdown-bar__fill energy-breakdown-bar__fill--lighting"
+                            style="width: 24%"></span>
+                    </div>
+                    <span class="energy-breakdown-item__percent">24%</span>
+                </div>
+
+                <div class="energy-breakdown-item">
+                    <div class="energy-breakdown-item__heading">
+                        <span>
+                            <i class="energy-category-dot energy-category-dot--climate"></i>
+                            <span data-i18n="energy.categories.climate">Climate</span>
+                        </span>
+                        <strong>3.4 kWh</strong>
+                    </div>
+                    <div class="energy-breakdown-bar">
+                        <span class="energy-breakdown-bar__fill energy-breakdown-bar__fill--climate"
+                            style="width: 40%"></span>
+                    </div>
+                    <span class="energy-breakdown-item__percent">40%</span>
+                </div>
+
+                <div class="energy-breakdown-item">
+                    <div class="energy-breakdown-item__heading">
+                        <span>
+                            <i class="energy-category-dot energy-category-dot--appliances"></i>
+                            <span data-i18n="energy.categories.appliances">Appliances</span>
+                        </span>
+                        <strong>2.2 kWh</strong>
+                    </div>
+                    <div class="energy-breakdown-bar">
+                        <span class="energy-breakdown-bar__fill energy-breakdown-bar__fill--appliances"
+                            style="width: 26%"></span>
+                    </div>
+                    <span class="energy-breakdown-item__percent">26%</span>
+                </div>
+
+                <div class="energy-breakdown-item">
+                    <div class="energy-breakdown-item__heading">
+                        <span>
+                            <i class="energy-category-dot energy-category-dot--other"></i>
+                            <span data-i18n="energy.categories.other">Other</span>
+                        </span>
+                        <strong>0.9 kWh</strong>
+                    </div>
+                    <div class="energy-breakdown-bar">
+                        <span class="energy-breakdown-bar__fill energy-breakdown-bar__fill--other"
+                            style="width: 10%"></span>
+                    </div>
+                    <span class="energy-breakdown-item__percent">10%</span>
+                </div>
+
+            </div>
+        </article>
+
+    </section>
+
+    <section class="energy-panel energy-devices-panel">
+        <div class="energy-panel__header">
+            <div>
+                <h2 data-i18n="energy.devices.title">Device Consumption</h2>
+                <p data-i18n="energy.devices.description">
+                    Example readings from individual devices
+                </p>
+            </div>
+
+            <span class="energy-devices-count" data-i18n="energy.devices.count">
+                1 device
+            </span>
+        </div>
+
+        <div class="energy-device-list">
+
+            <div class="energy-device-row">
+                <div class="energy-device-row__main">
+                    <span class="energy-device-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="5" y="2" width="14" height="20" rx="3"/>
+                            <path d="M9 7v2M15 7v2M9 16h6"/>
+                        </svg>
+                    </span>
+
+                    <div>
+                        <strong data-i18n="energy.devices.smartPlug">Smart Plug</strong>
+                        <span data-i18n="energy.devices.smartPlugLocation">Living Room</span>
+                    </div>
+                </div>
+
+                <div class="energy-device-row__metrics">
+                    <div>
+                        <strong>120 W</strong>
+                        <span data-i18n="energy.devices.power">Current power</span>
+                    </div>
+                    <div>
+                        <strong>1.8 kWh</strong>
+                        <span data-i18n="energy.devices.consumption">Today</span>
+                    </div>
+                </div>
+
+                <span class="energy-device-status" data-i18n="energy.devices.demoStatus">
+                    Example
+                </span>
+            </div>
+
+        </div>
+    </section>
+
+    <p class="energy-disclaimer" data-i18n="energy.disclaimer">
+        The figures on this page are illustrative and do not represent measured
+        whole-home energy consumption.
+    </p>
+
+</section>

@@ -11,6 +11,7 @@
         "network": "Network",
         "zones": "Zones",
         "schedules": "Schedules",
+        "energy": "Energy",
         "integrations": "Integrations",
         "settings": "Settings"
     },
@@ -29,6 +30,7 @@
         "devices": "Devices",
         "network": "Network",
         "zones": "Zones",
+        "energy": "Energy",
         "integrations": "Integrations",
         "settings": "Settings",
         "placeholder": "This section will be connected in a later step."
@@ -128,6 +130,51 @@
             "create": "Create Zone"
         }
     },
+    "energy": {
+        "title": "Energy",
+        "subtitle": "Monitor and understand your home's energy consumption.",
+        "demo": "Demo data",
+        "stats": {
+            "today": "Today's Consumption",
+            "todayNote": "Illustrative daily usage",
+            "power": "Current Power",
+            "powerNote": "Example power reading",
+            "month": "This Month",
+            "monthNote": "Illustrative monthly usage",
+            "cost": "Estimated Cost",
+            "costNote": "Example cost for this month"
+        },
+        "chart": {
+            "title": "Energy Consumption",
+            "description": "Consumption over time",
+            "day": "Day",
+            "week": "Week",
+            "month": "Month",
+            "today": "Today"
+        },
+        "breakdown": {
+            "title": "Consumption Breakdown",
+            "description": "Estimated distribution by category",
+            "today": "Today"
+        },
+        "categories": {
+            "lighting": "Lighting",
+            "climate": "Climate",
+            "appliances": "Appliances",
+            "other": "Other"
+        },
+        "devices": {
+            "title": "Device Consumption",
+            "description": "Example readings from individual devices",
+            "count": "1 device",
+            "smartPlug": "Smart Plug",
+            "smartPlugLocation": "Living Room",
+            "power": "Current power",
+            "consumption": "Today",
+            "demoStatus": "Example"
+        },
+        "disclaimer": "The figures on this page are illustrative and do not represent measured whole-home energy consumption."
+    },
     "pageMeta": {
         "dashboard": {
             "title": "Dashboard",
@@ -152,6 +199,10 @@
         "zones": {
             "title": "Zones",
             "description": "Manage your home, rooms and other areas."
+        },
+        "energy": {
+            "title": "Energy",
+            "description": "Monitor and understand your home's energy consumption."
         },
         "integrations": {
             "title": "Integrations",
