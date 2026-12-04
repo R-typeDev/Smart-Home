@@ -90,7 +90,53 @@
     width: 20px;
     height: 20px;
     flex: 0 0 20px;
-    object-fit: contain;
+    background-color: currentColor;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+}
+
+.nav-icon--dashboard {
+    mask-image: url("/assets/icons/dashboard.svg");
+    -webkit-mask-image: url("/assets/icons/dashboard.svg");
+}
+
+.nav-icon--devices {
+    mask-image: url("/assets/icons/devices.svg");
+    -webkit-mask-image: url("/assets/icons/devices.svg");
+}
+
+.nav-icon--network {
+    mask-image: url("/assets/icons/network.svg");
+    -webkit-mask-image: url("/assets/icons/network.svg");
+}
+
+.nav-icon--zones {
+    mask-image: url("/assets/icons/zones.svg");
+    -webkit-mask-image: url("/assets/icons/zones.svg");
+}
+
+.nav-icon--schedules {
+    mask-image: url("/assets/icons/calendar-1.svg");
+    -webkit-mask-image: url("/assets/icons/calendar-1.svg");
+}
+
+.nav-icon--energy {
+    mask-image: url("/assets/icons/zap.svg");
+    -webkit-mask-image: url("/assets/icons/zap.svg");
+}
+
+.nav-icon--integrations {
+    mask-image: url("/assets/icons/integrations.svg");
+    -webkit-mask-image: url("/assets/icons/integrations.svg");
+}
+
+.nav-icon--settings {
+    mask-image: url("/assets/icons/settings.svg");
+    -webkit-mask-image: url("/assets/icons/settings.svg");
 }
 
 .app-content {
