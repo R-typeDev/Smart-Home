@@ -200,8 +200,8 @@
     --zone-icon: url("/assets/icons/park.svg");
 }
 
-.add-zone-icon-option[data-icon="land-plot"] {
-    --zone-icon: url("/assets/icons/land-plot.svg");
+.add-zone-icon-option[data-icon="zones"] {
+    --zone-icon: url("/assets/icons/zones.svg");
 }
 
 .add-zone-icon-option:hover {
