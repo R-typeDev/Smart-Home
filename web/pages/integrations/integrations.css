@@ -194,7 +194,25 @@
     flex: 0 0 auto;
     width: 22px;
     height: 22px;
-    object-fit: contain;
+    background-color: currentColor;
+    mask-position: center;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+}
+
+.integration-connection-icon--local {
+    color: #168A68;
+    mask-image: url("/assets/icons/Local.svg");
+    -webkit-mask-image: url("/assets/icons/Local.svg");
+}
+
+.integration-connection-icon--cloud {
+    color: #2878d0;
+    mask-image: url("/assets/icons/Cloud.svg");
+    -webkit-mask-image: url("/assets/icons/Cloud.svg");
 }
 
 /* Method detail cards */

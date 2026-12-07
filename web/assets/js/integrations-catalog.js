@@ -7,11 +7,6 @@ import {
 
 const CATALOG_URL = "/api/integrations/catalog";
 
-const CONNECTION_ICONS = {
-    local: "/assets/icons/Local.png",
-    cloud: "/assets/icons/Cloud.png"
-};
-
 const STATUS_KEYS = {
     enabled: "integrations.statusEnabled",
     disabled: "integrations.statusDisabled",
@@ -127,19 +122,15 @@ function sortConnectionMethods(methods) {
 }
 
 function renderConnectionIcon(connectionType) {
-    const icon = CONNECTION_ICONS[connectionType];
-
-    if (!icon) {
+    if (connectionType !== "local" && connectionType !== "cloud") {
         return "";
     }
 
     return `
-        <img
-            class="integration-connection-icon"
-            src="${icon}"
-            alt=""
-            aria-hidden="true"
-        >
+        <span
+            class="integration-connection-icon integration-connection-icon--${connectionType}"
+            aria-hidden="true">
+        </span>
     `;
 }
 
