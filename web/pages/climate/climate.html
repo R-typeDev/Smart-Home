@@ -1,0 +1,107 @@
+<section class="climate-page">
+
+    <header class="page-header climate-page__header">
+        <div>
+            <h1 data-i18n="climate.title">Climate</h1>
+            <p class="climate-page__subtitle" data-i18n="climate.subtitle">
+                Monitor and manage the climate in your home.
+            </p>
+        </div>
+    </header>
+
+    <section class="climate-overview">
+
+        <article class="climate-card climate-card--temperature">
+            <div class="climate-card__top">
+                <div class="climate-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M14 14.76V5a3 3 0 0 0-6 0v9.76a5 5 0 1 0 6 0Z"/>
+                        <path d="M11 11v7"/>
+                    </svg>
+                </div>
+                <span class="climate-card__label" data-i18n="climate.temperature.title">
+                    Temperature
+                </span>
+            </div>
+
+            <div class="climate-card__content">
+                <strong class="climate-card__value" data-climate-value="temperature">—</strong>
+                <span class="climate-card__unit">°C</span>
+            </div>
+
+            <p class="climate-card__description" data-i18n="climate.temperature.description">
+                Indoor temperature
+            </p>
+        </article>
+
+        <article class="climate-card climate-card--humidity">
+            <div class="climate-card__top">
+                <div class="climate-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 22a7 7 0 0 0 7-7c0-4-7-13-7-13S5 11 5 15a7 7 0 0 0 7 7Z"/>
+                    </svg>
+                </div>
+                <span class="climate-card__label" data-i18n="climate.humidity.title">
+                    Humidity
+                </span>
+            </div>
+
+            <div class="climate-card__content">
+                <strong class="climate-card__value" data-climate-value="humidity">—</strong>
+                <span class="climate-card__unit">%</span>
+            </div>
+
+            <p class="climate-card__description" data-i18n="climate.humidity.description">
+                Indoor humidity
+            </p>
+        </article>
+
+        <article class="climate-card climate-card--heating">
+            <div class="climate-card__top">
+                <div class="climate-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 22c4 0 7-3 7-7-0-3-2-5-4-7 0 3-2 4-2 4 0-5-3-9-5-10 1 5-4 8-4 13 0 4 3 7 8 7Z"/>
+                    </svg>
+                </div>
+                <span class="climate-card__label" data-i18n="climate.heating.title">
+                    Heating
+                </span>
+            </div>
+
+            <div class="climate-card__content">
+                <strong class="climate-card__value" data-climate-value="heating">—</strong>
+            </div>
+
+            <p class="climate-card__description" data-i18n="climate.heating.description">
+                Heating system status
+            </p>
+        </article>
+
+    </section>
+
+    <section class="climate-section">
+        <div class="climate-section__header">
+            <div>
+                <h2 data-i18n="climate.devices.title">Climate Devices</h2>
+                <p data-i18n="climate.devices.description">
+                    Sensors, thermostats and climate control equipment.
+                </p>
+            </div>
+
+            <span class="climate-section__count" data-climate-device-count>0</span>
+        </div>
+
+        <div class="climate-empty" data-climate-empty>
+            <h3 data-i18n="climate.devices.emptyTitle">
+                Home Climate
+            </h3>
+
+            <p data-i18n="climate.devices.emptyDescription">
+                Climate devices, readings and their current states will appear here.
+            </p>
+        </div>
+
+        <div class="climate-devices" data-climate-devices hidden></div>
+    </section>
+
+</section>

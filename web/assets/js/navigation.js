@@ -115,6 +115,13 @@ const pages = {
         css: "/pages/Energy/energy.css"
     },
 
+    "/climate": {
+        name: "climate",
+        html: "/pages/climate/climate.html",
+        js: "/pages/climate/climate.js",
+        css: "/pages/climate/climate.css"
+    },
+
     "/integrations": {
         name: "integrations",
         html: "/pages/integrations/integrations.html",

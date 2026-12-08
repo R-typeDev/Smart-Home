@@ -129,6 +129,11 @@
     -webkit-mask-image: url("/assets/icons/zap.svg");
 }
 
+.nav-icon--climate {
+    mask-image: url("/assets/icons/thermometer.svg");
+    -webkit-mask-image: url("/assets/icons/thermometer.svg");
+}
+
 .nav-icon--integrations {
     mask-image: url("/assets/icons/integrations.svg");
     -webkit-mask-image: url("/assets/icons/integrations.svg");

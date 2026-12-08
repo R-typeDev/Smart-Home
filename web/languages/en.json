@@ -12,6 +12,7 @@
         "zones": "Zones",
         "schedules": "Schedules",
         "energy": "Energy",
+        "climate": "Climate",
         "integrations": "Integrations",
         "settings": "Settings"
     },
@@ -31,6 +32,7 @@
         "network": "Network",
         "zones": "Zones",
         "energy": "Energy",
+        "climate": "Climate",
         "integrations": "Integrations",
         "settings": "Settings",
         "placeholder": "This section will be connected in a later step."
@@ -175,6 +177,28 @@
         },
         "disclaimer": "The figures on this page are illustrative and do not represent measured whole-home energy consumption."
     },
+    "climate": {
+        "title": "Climate",
+        "subtitle": "Monitor and manage the climate in your home.",
+        "temperature": {
+            "title": "Temperature",
+            "description": "Indoor temperature"
+        },
+        "humidity": {
+            "title": "Humidity",
+            "description": "Indoor humidity"
+        },
+        "heating": {
+            "title": "Heating",
+            "description": "Heating system status"
+        },
+        "devices": {
+            "title": "Climate Devices",
+            "description": "Sensors, thermostats and climate control equipment.",
+            "emptyTitle": "Home Climate",
+            "emptyDescription": "Climate devices, readings and their current states will appear here."
+        }
+    },
     "pageMeta": {
         "dashboard": {
             "title": "Dashboard",
@@ -203,6 +227,10 @@
         "energy": {
             "title": "Energy",
             "description": "Monitor and understand your home's energy consumption."
+        },
+        "climate": {
+            "title": "Climate",
+            "description": "Monitor and manage the climate in your home."
         },
         "integrations": {
             "title": "Integrations",
@@ -431,8 +459,7 @@
             "calendar": "Calendar",
             "schedule": "Schedule",
             "history": "History"
-        }
-    ,
+        },
         "common": {
             "today": "Today",
             "upcoming": "Upcoming",
@@ -480,5 +507,6 @@
             "temperatureSetTo22": "Temperature set to 22°C",
             "hallwayLightsOff": "Hallway Lights Off",
             "executedSuccessfully": "Executed successfully"
-        }}
+        }
+    }
 }
