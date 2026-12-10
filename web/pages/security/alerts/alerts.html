@@ -1,0 +1,96 @@
+<section class="security-page security-alerts">
+    <header class="security-page__header">
+        <div>
+            <h1 data-i18n="security.alerts.title">Оповещения</h1>
+            <p class="security-page__subtitle" data-i18n="security.alerts.description">
+                Просмотр активных предупреждений и событий безопасности.
+            </p>
+        </div>
+    </header>
+
+    <nav class="security-nav" aria-label="Security navigation">
+        <a class="security-nav__item" href="/security" data-route="/security">
+            <img src="/assets/icons/shield-ellipsis.svg" alt="">
+            <span data-i18n="security.tabs.overview">Обзор</span>
+        </a>
+        <a class="security-nav__item" href="/security/alarm" data-route="/security/alarm">
+            <img src="/assets/icons/shield-exclamation-point.svg" alt="">
+            <span data-i18n="security.tabs.alarm">Сигнализация</span>
+        </a>
+        <a class="security-nav__item" href="/security/sensors" data-route="/security/sensors">
+            <img src="/assets/icons/radar.svg" alt="">
+            <span data-i18n="security.tabs.sensors">Датчики</span>
+        </a>
+        <a class="security-nav__item security-nav__item--active" href="/security/alerts" data-route="/security/alerts">
+            <img src="/assets/icons/bell-ring.svg" alt="">
+            <span data-i18n="security.tabs.alerts">Оповещения</span>
+        </a>
+        <a class="security-nav__item" href="/security/history" data-route="/security/history">
+            <img src="/assets/icons/rotate-ccw-clock.svg" alt="">
+            <span data-i18n="security.tabs.history">История</span>
+        </a>
+    </nav>
+
+    <div class="security-alerts__stats">
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/bell-ring.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.alerts.activeAlerts">Активные оповещения</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/alert-circle.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.alerts.unacknowledged">Не подтверждены</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/check-circle.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.alerts.acknowledged">Подтверждены</span>
+                <strong>0</strong>
+            </div>
+        </article>
+    </div>
+
+    <section class="security-panel security-alerts__list">
+        <div class="security-panel__header">
+            <div>
+                <h2 data-i18n="security.alerts.allAlerts">Все оповещения</h2>
+                <p data-i18n="security.alerts.description">
+                    Просмотр активных предупреждений и событий безопасности.
+                </p>
+            </div>
+        </div>
+
+        <div class="security-alerts__filters">
+            <button class="security-alerts__filter security-alerts__filter--active" type="button" data-filter="all">
+                <span data-i18n="security.alerts.allAlerts">Все оповещения</span>
+            </button>
+            <button class="security-alerts__filter" type="button" data-filter="unacknowledged">
+                <span data-i18n="security.alerts.unacknowledged">Не подтверждены</span>
+            </button>
+            <button class="security-alerts__filter" type="button" data-filter="acknowledged">
+                <span data-i18n="security.alerts.acknowledged">Подтверждены</span>
+            </button>
+        </div>
+
+        <div class="security-empty-state">
+            <img src="/assets/icons/bell-ring.svg" alt="">
+            <h3 data-i18n="security.alerts.noAlerts">Нет активных оповещений</h3>
+            <p data-i18n="security.alerts.noAlertsDescription">
+                Нет оповещений безопасности, требующих внимания.
+            </p>
+        </div>
+    </section>
+</section>

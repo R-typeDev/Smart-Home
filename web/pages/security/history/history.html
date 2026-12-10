@@ -1,0 +1,107 @@
+<section class="security-page security-history">
+    <header class="security-page__header">
+        <div>
+            <h1 data-i18n="security.history.title">История</h1>
+            <p class="security-page__subtitle" data-i18n="security.history.description">
+                История событий и активности системы безопасности.
+            </p>
+        </div>
+    </header>
+
+    <nav class="security-nav" aria-label="Security navigation">
+        <a class="security-nav__item" href="/security" data-route="/security">
+            <img src="/assets/icons/shield-ellipsis.svg" alt="">
+            <span data-i18n="security.tabs.overview">Обзор</span>
+        </a>
+        <a class="security-nav__item" href="/security/alarm" data-route="/security/alarm">
+            <img src="/assets/icons/shield-exclamation-point.svg" alt="">
+            <span data-i18n="security.tabs.alarm">Сигнализация</span>
+        </a>
+        <a class="security-nav__item" href="/security/sensors" data-route="/security/sensors">
+            <img src="/assets/icons/radar.svg" alt="">
+            <span data-i18n="security.tabs.sensors">Датчики</span>
+        </a>
+        <a class="security-nav__item" href="/security/alerts" data-route="/security/alerts">
+            <img src="/assets/icons/bell-ring.svg" alt="">
+            <span data-i18n="security.tabs.alerts">Оповещения</span>
+        </a>
+        <a class="security-nav__item security-nav__item--active" href="/security/history" data-route="/security/history">
+            <img src="/assets/icons/rotate-ccw-clock.svg" alt="">
+            <span data-i18n="security.tabs.history">История</span>
+        </a>
+    </nav>
+
+    <div class="security-history__stats">
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/clock.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.history.today">За сегодня</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/shield-check.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.history.alarmEvents">События сигнализации</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/radar.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.history.sensorEvents">События датчиков</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/activity.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.history.systemEvents">Системные события</span>
+                <strong>0</strong>
+            </div>
+        </article>
+    </div>
+
+    <section class="security-panel security-history__list">
+        <div class="security-panel__header">
+            <div>
+                <h2 data-i18n="security.history.eventHistory">История событий</h2>
+                <p data-i18n="security.history.recentEvents">Последние события системы безопасности</p>
+            </div>
+        </div>
+
+        <div class="security-history__filters">
+            <button class="security-history__filter security-history__filter--active" type="button" data-filter="all">
+                <span data-i18n="security.history.filterAll">Все события</span>
+            </button>
+            <button class="security-history__filter" type="button" data-filter="alarm">
+                <span data-i18n="security.history.filterAlarm">События сигнализации</span>
+            </button>
+            <button class="security-history__filter" type="button" data-filter="sensors">
+                <span data-i18n="security.history.filterSensors">События датчиков</span>
+            </button>
+            <button class="security-history__filter" type="button" data-filter="system">
+                <span data-i18n="security.history.filterSystem">Системные события</span>
+            </button>
+        </div>
+
+        <div class="security-empty-state">
+            <img src="/assets/icons/rotate-ccw-clock.svg" alt="">
+            <h3 data-i18n="security.history.noEvents">Нет событий безопасности</h3>
+            <p data-i18n="security.history.noEventsDescription">
+                Здесь будут отображаться события, записанные системой безопасности.
+            </p>
+        </div>
+    </section>
+</section>

@@ -134,6 +134,11 @@
     -webkit-mask-image: url("/assets/icons/thermometer.svg");
 }
 
+.nav-icon--security {
+    mask-image: url("/assets/icons/shield.svg");
+    -webkit-mask-image: url("/assets/icons/shield.svg");
+}
+
 .nav-icon--integrations {
     mask-image: url("/assets/icons/integrations.svg");
     -webkit-mask-image: url("/assets/icons/integrations.svg");

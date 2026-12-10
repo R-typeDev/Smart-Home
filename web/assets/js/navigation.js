@@ -122,6 +122,41 @@ const pages = {
         css: "/pages/climate/climate.css"
     },
 
+    "/security": {
+        name: "security-overview",
+        html: "/pages/Security/overview/overview.html",
+        js: "/pages/Security/overview/overview.js",
+        css: "/pages/Security/overview/overview.css"
+    },
+
+    "/security/alarm": {
+        name: "security-alarm",
+        html: "/pages/Security/alarm/alarm.html",
+        js: "/pages/Security/alarm/alarm.js",
+        css: "/pages/Security/alarm/alarm.css"
+    },
+
+    "/security/sensors": {
+        name: "security-sensors",
+        html: "/pages/Security/sensors/sensors.html",
+        js: "/pages/Security/sensors/sensors.js",
+        css: "/pages/Security/sensors/sensors.css"
+    },
+
+    "/security/alerts": {
+        name: "security-alerts",
+        html: "/pages/Security/alerts/alerts.html",
+        js: "/pages/Security/alerts/alerts.js",
+        css: "/pages/Security/alerts/alerts.css"
+    },
+
+    "/security/history": {
+        name: "security-history",
+        html: "/pages/Security/history/history.html",
+        js: "/pages/Security/history/history.js",
+        css: "/pages/Security/history/history.css"
+    },
+
     "/integrations": {
         name: "integrations",
         html: "/pages/integrations/integrations.html",
@@ -311,7 +346,9 @@ async function navigate(path, updateHistory = true) {
 
         const isActive = linkRoute === route.path ||
             (linkRoute === "/schedules" &&
-                route.path.startsWith("/schedules/"));
+                route.path.startsWith("/schedules/")) ||
+            (linkRoute === "/security" &&
+                route.path.startsWith("/security/"));
 
         if (isActive) {
             link.setAttribute("aria-current", "page");

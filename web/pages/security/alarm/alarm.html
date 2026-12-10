@@ -1,0 +1,143 @@
+
+<section class="security-page security-alarm">
+
+    <header class="page-header security-page__header">
+        <div>
+            <h1 data-i18n="security.alarm.title">Alarm</h1>
+            <p class="security-page__subtitle" data-i18n="security.alarm.description">
+                Manage your home alarm system.
+            </p>
+        </div>
+    </header>
+
+    <nav class="security-nav" aria-label="Security navigation">
+
+        <a class="security-nav__item" href="/security" data-route="/security">
+            <span class="security-nav__icon">
+                <img src="/assets/icons/shield-ellipsis.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.overview">Overview</span>
+        </a>
+
+        <a class="security-nav__item is-active" href="/security/alarm" data-route="/security/alarm" aria-current="page">
+            <span class="security-nav__icon">
+                <img src="/assets/icons/shield-exclamation-point.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.alarm">Alarm</span>
+        </a>
+
+        <a class="security-nav__item" href="/security/sensors" data-route="/security/sensors">
+            <span class="security-nav__icon">
+                <img src="/assets/icons/radar.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.sensors">Sensors</span>
+        </a>
+
+        <a class="security-nav__item" href="/security/alerts" data-route="/security/alerts">
+            <span class="security-nav__icon">
+                <img src="/assets/icons/bell-ring.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.alerts">Alerts</span>
+        </a>
+
+        <a class="security-nav__item" href="/security/history" data-route="/security/history">
+            <span class="security-nav__icon">
+                <img src="/assets/icons/rotate-ccw-clock.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.history">History</span>
+        </a>
+
+    </nav>
+
+    <section class="security-alarm__content">
+
+        <div class="security-panel security-alarm__current">
+            <div class="security-panel__header">
+                <div>
+                    <h2 data-i18n="security.alarm.currentMode">Current Mode</h2>
+                    <p data-i18n="security.alarm.systemStatus">System Status</p>
+                </div>
+                <span class="security-stat-card__icon security-stat-card__icon--alarm">
+                    <img src="/assets/icons/shield.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+
+            <div class="security-alarm__status">
+                <span class="security-alarm__status-icon">
+                    <img src="/assets/icons/shield-off.svg" alt="" aria-hidden="true">
+                </span>
+                <div>
+                    <h3 data-i18n="security.alarm.disarmed">Disarmed</h3>
+                    <p data-i18n="security.alarm.lastChanged">Last status change</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="security-panel security-alarm__modes">
+            <div class="security-panel__header">
+                <div>
+                    <h2 data-i18n="security.alarm.selectMode">Select an alarm mode</h2>
+                </div>
+            </div>
+
+            <div class="security-alarm__mode-grid">
+
+                <article class="security-alarm__mode security-alarm__mode--away">
+                    <span class="security-alarm__mode-icon">
+                        <img src="/assets/icons/shield-check.svg" alt="" aria-hidden="true">
+                    </span>
+                    <h3 data-i18n="security.alarm.armAway">Arm Away</h3>
+                    <p data-i18n="security.alarm.armAwayDescription">
+                        Fully arm the security system when nobody is home.
+                    </p>
+                </article>
+
+                <article class="security-alarm__mode security-alarm__mode--stay">
+                    <span class="security-alarm__mode-icon">
+                        <img src="/assets/icons/shield-house.svg" alt="" aria-hidden="true">
+                    </span>
+                    <h3 data-i18n="security.alarm.stayArm">Stay Arm</h3>
+                    <p data-i18n="security.alarm.stayArmDescription">
+                        Arm selected sensors while you are at home.
+                    </p>
+                </article>
+
+                <article class="security-alarm__mode security-alarm__mode--disarm">
+                    <span class="security-alarm__mode-icon">
+                        <img src="/assets/icons/shield-off.svg" alt="" aria-hidden="true">
+                    </span>
+                    <h3 data-i18n="security.alarm.disarm">Disarm</h3>
+                    <p data-i18n="security.alarm.disarmDescription">
+                        Disarm the intrusion alarm system.
+                    </p>
+                </article>
+
+                <article class="security-alarm__mode security-alarm__mode--sos">
+                    <span class="security-alarm__mode-icon">
+                        <img src="/assets/icons/siren.svg" alt="" aria-hidden="true">
+                    </span>
+                    <h3 data-i18n="security.alarm.sos">SOS</h3>
+                    <p data-i18n="security.alarm.sosDescription">
+                        Trigger an emergency alarm.
+                    </p>
+                </article>
+
+            </div>
+        </div>
+
+        <div class="security-panel security-alarm__zones">
+            <div class="security-panel__header">
+                <div>
+                    <h2 data-i18n="security.alarm.protectedZones">Protected Zones</h2>
+                    <p data-i18n="security.alarm.readyToArm">Ready to arm</p>
+                </div>
+            </div>
+        </div>
+
+        <p class="security-alarm__notice" data-i18n="security.alarm.demoNotice">
+            Alarm controls are for display purposes only and are not connected to real devices.
+        </p>
+
+    </section>
+
+</section>

@@ -1,0 +1,113 @@
+
+<section class="security-page security-sensors">
+    <header class="security-page__header">
+        <div>
+            <h1 data-i18n="security.sensors.title">Датчики</h1>
+            <p class="security-page__subtitle" data-i18n="security.sensors.description">
+                Просмотр и мониторинг датчиков безопасности дома.
+            </p>
+        </div>
+    </header>
+
+    <nav class="security-nav" aria-label="Security navigation">
+        <a class="security-nav__item" href="/security" data-route="/security">
+            <img src="/assets/icons/shield-ellipsis.svg" alt="">
+            <span data-i18n="security.tabs.overview">Обзор</span>
+        </a>
+        <a class="security-nav__item" href="/security/alarm" data-route="/security/alarm">
+            <img src="/assets/icons/shield-exclamation-point.svg" alt="">
+            <span data-i18n="security.tabs.alarm">Сигнализация</span>
+        </a>
+        <a class="security-nav__item security-nav__item--active" href="/security/sensors" data-route="/security/sensors">
+            <img src="/assets/icons/radar.svg" alt="">
+            <span data-i18n="security.tabs.sensors">Датчики</span>
+        </a>
+        <a class="security-nav__item" href="/security/alerts" data-route="/security/alerts">
+            <img src="/assets/icons/bell-ring.svg" alt="">
+            <span data-i18n="security.tabs.alerts">Оповещения</span>
+        </a>
+        <a class="security-nav__item" href="/security/history" data-route="/security/history">
+            <img src="/assets/icons/rotate-ccw-clock.svg" alt="">
+            <span data-i18n="security.tabs.history">История</span>
+        </a>
+    </nav>
+
+    <div class="security-sensors__stats">
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/radar.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.sensors.total">Всего датчиков</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/wifi.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.sensors.online">В сети</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/wifi-off.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.sensors.offline">Не в сети</span>
+                <strong>0</strong>
+            </div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__icon">
+                <img src="/assets/icons/bell-ring.svg" alt="">
+            </div>
+            <div>
+                <span data-i18n="security.sensors.triggered">Сработали</span>
+                <strong>0</strong>
+            </div>
+        </article>
+    </div>
+
+    <section class="security-panel security-sensors__list">
+        <div class="security-panel__header">
+            <div>
+                <h2 data-i18n="security.sensors.sensorList">Список датчиков</h2>
+                <p data-i18n="security.sensors.allSensors">Все зарегистрированные датчики безопасности</p>
+            </div>
+        </div>
+
+        <div class="security-sensors__table-wrapper">
+            <table class="security-sensors__table">
+                <thead>
+                    <tr>
+                        <th data-i18n="security.sensors.name">Датчик</th>
+                        <th data-i18n="security.sensors.type">Тип</th>
+                        <th data-i18n="security.sensors.zone">Зона</th>
+                        <th data-i18n="security.sensors.status">Состояние</th>
+                        <th data-i18n="security.sensors.battery">Батарея</th>
+                        <th data-i18n="security.sensors.lastUpdate">Обновление</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td colspan="6">
+                            <div class="security-empty-state">
+                                <img src="/assets/icons/radar.svg" alt="">
+                                <h3 data-i18n="security.sensors.noSensors">Нет зарегистрированных датчиков</h3>
+                                <p data-i18n="security.sensors.noSensorsDescription">
+                                    Добавленные в систему датчики безопасности появятся здесь.
+                                </p>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</section>

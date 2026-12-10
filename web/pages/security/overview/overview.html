@@ -1,0 +1,206 @@
+
+<section class="security-page security-overview">
+
+    <header class="page-header security-page__header">
+        <div>
+            <h1 data-i18n="security.title">Security</h1>
+            <p class="security-page__subtitle" data-i18n="security.subtitle">
+                Monitor and manage your home security.
+            </p>
+        </div>
+    </header>
+
+    <nav class="security-nav" aria-label="Security navigation">
+
+        <a
+            class="security-nav__item is-active"
+            href="/security"
+            data-route="/security"
+            aria-current="page"
+        >
+            <span class="security-nav__icon">
+                <img src="/assets/icons/shield-ellipsis.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.overview">Overview</span>
+        </a>
+
+        <a
+            class="security-nav__item"
+            href="/security/alarm"
+            data-route="/security/alarm"
+        >
+            <span class="security-nav__icon">
+                <img src="/assets/icons/shield-exclamation-point.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.alarm">Alarm</span>
+        </a>
+
+        <a
+            class="security-nav__item"
+            href="/security/sensors"
+            data-route="/security/sensors"
+        >
+            <span class="security-nav__icon">
+                <img src="/assets/icons/radar.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.sensors">Sensors</span>
+        </a>
+
+        <a
+            class="security-nav__item"
+            href="/security/alerts"
+            data-route="/security/alerts"
+        >
+            <span class="security-nav__icon">
+                <img src="/assets/icons/bell-ring.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.alerts">Alerts</span>
+        </a>
+
+        <a
+            class="security-nav__item"
+            href="/security/history"
+            data-route="/security/history"
+        >
+            <span class="security-nav__icon">
+                <img src="/assets/icons/rotate-ccw-clock.svg" alt="" aria-hidden="true">
+            </span>
+            <span data-i18n="security.tabs.history">History</span>
+        </a>
+
+    </nav>
+
+    <section class="security-stats" aria-label="Security statistics">
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__top">
+                <span class="security-stat-card__label" data-i18n="security.overview.securityStatus">Security Status</span>
+                <span class="security-stat-card__icon security-stat-card__icon--secure">
+                    <img src="/assets/icons/shield-check.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="security-stat-card__value security-stat-card__value--secure" data-i18n="security.overview.allSecure">
+                All systems normal
+            </div>
+            <div class="security-stat-card__note" data-i18n="security.overview.currentStatus">Current security system status</div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__top">
+                <span class="security-stat-card__label" data-i18n="security.overview.alarmMode">Alarm Mode</span>
+                <span class="security-stat-card__icon security-stat-card__icon--alarm">
+                    <img src="/assets/icons/shield.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="security-stat-card__value" data-i18n="security.alarm.disarmed">Disarmed</div>
+            <div class="security-stat-card__note" data-i18n="security.overview.currentMode">Current alarm mode</div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__top">
+                <span class="security-stat-card__label" data-i18n="security.overview.sensors">Sensors</span>
+                <span class="security-stat-card__icon security-stat-card__icon--sensors">
+                    <img src="/assets/icons/radar.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="security-stat-card__value">8</div>
+            <div class="security-stat-card__note" data-i18n="security.overview.totalSensors">Total registered sensors</div>
+        </article>
+
+        <article class="security-stat-card">
+            <div class="security-stat-card__top">
+                <span class="security-stat-card__label" data-i18n="security.overview.activeAlerts">Active Alerts</span>
+                <span class="security-stat-card__icon security-stat-card__icon--alerts">
+                    <img src="/assets/icons/bell-ring.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="security-stat-card__value">0</div>
+            <div class="security-stat-card__note" data-i18n="security.overview.requiresAttention">Events requiring attention</div>
+        </article>
+
+    </section>
+
+    <div class="security-overview__grid">
+
+        <section class="security-panel security-quick-actions">
+            <div class="security-panel__header">
+                <div>
+                    <h2 data-i18n="security.overview.quickActions">Quick Actions</h2>
+                    <p data-i18n="security.overview.manageSecurity">Manage your home security</p>
+                </div>
+            </div>
+
+            <div class="security-quick-actions__grid">
+
+                <a class="security-action security-action--away" href="/security/alarm" data-route="/security/alarm">
+                    <span class="security-action__icon">
+                        <img src="/assets/icons/shield-check.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span data-i18n="security.overview.armAway">Arm Away</span>
+                </a>
+
+                <a class="security-action security-action--stay" href="/security/alarm" data-route="/security/alarm">
+                    <span class="security-action__icon">
+                        <img src="/assets/icons/shield-house.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span data-i18n="security.overview.stayArm">Stay Arm</span>
+                </a>
+
+                <a class="security-action security-action--disarm" href="/security/alarm" data-route="/security/alarm">
+                    <span class="security-action__icon">
+                        <img src="/assets/icons/shield-off.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span data-i18n="security.overview.disarm">Disarm</span>
+                </a>
+
+                <a class="security-action security-action--sos" href="/security/alarm" data-route="/security/alarm">
+                    <span class="security-action__icon">
+                        <img src="/assets/icons/siren.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span data-i18n="security.overview.sos">SOS</span>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="security-panel security-recent-alerts">
+            <div class="security-panel__header">
+                <div>
+                    <h2 data-i18n="security.overview.recentAlerts">Recent Alerts</h2>
+                    <p data-i18n="security.overview.latestSecurityAlerts">Latest security events requiring attention</p>
+                </div>
+                <a href="/security/alerts" data-route="/security/alerts" data-i18n="security.overview.viewAlerts">
+                    View alerts
+                </a>
+            </div>
+
+            <div class="security-empty-state">
+                <span class="security-empty-state__icon">
+                    <img src="/assets/icons/bell-ring.svg" alt="" aria-hidden="true">
+                </span>
+                <p data-i18n="security.overview.noRecentAlerts">No recent alerts</p>
+            </div>
+        </section>
+
+        <section class="security-panel security-recent-activity">
+            <div class="security-panel__header">
+                <div>
+                    <h2 data-i18n="security.overview.recentActivity">Recent Activity</h2>
+                    <p data-i18n="security.overview.latestSecurityActivity">Latest security system activity</p>
+                </div>
+                <a href="/security/history" data-route="/security/history" data-i18n="security.overview.viewHistory">
+                    View history
+                </a>
+            </div>
+
+            <div class="security-empty-state">
+                <span class="security-empty-state__icon">
+                    <img src="/assets/icons/rotate-ccw-clock.svg" alt="" aria-hidden="true">
+                </span>
+                <p data-i18n="security.overview.noRecentActivity">No recent activity</p>
+            </div>
+        </section>
+
+    </div>
+
+</section>
