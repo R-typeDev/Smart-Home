@@ -108,6 +108,13 @@ const pages = {
         css: "/pages/Schedules/history/history.css"
     },
 
+    "/automations": {
+        name: "automations",
+        html: "/pages/Automations/automations.html",
+        js: "/pages/Automations/automations.js",
+        css: "/pages/Automations/automations.css"
+    },
+
     "/energy": {
         name: "energy",
         html: "/pages/Energy/energy.html",

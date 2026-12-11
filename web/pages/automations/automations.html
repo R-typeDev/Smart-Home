@@ -1,0 +1,187 @@
+
+<section class="automations-page">
+
+    <header class="page-header automations-page__header">
+        <div>
+            <h1 data-i18n="automations.title">Automations</h1>
+            <p class="automations-page__subtitle" data-i18n="automations.subtitle">
+                Manage your smart home automations and scenes.
+            </p>
+        </div>
+
+        <button class="automations-add-button" type="button" disabled>
+            <span>+</span>
+            <span data-i18n="automations.createAutomation">Create Automation</span>
+        </button>
+    </header>
+
+    <section class="automations-stats" aria-label="Automation statistics">
+
+        <article class="automation-stat-card">
+            <div class="automation-stat-card__top">
+                <span class="automation-stat-card__label" data-i18n="automations.stats.total">Total Automations</span>
+                <span class="automation-stat-card__icon automation-stat-card__icon--total">
+                    <img src="/assets/icons/workflow.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="automation-stat-card__value">15</div>
+            <div class="automation-stat-card__note" data-i18n="automations.stats.allConfigured">All configured automations</div>
+        </article>
+
+        <article class="automation-stat-card">
+            <div class="automation-stat-card__top">
+                <span class="automation-stat-card__label" data-i18n="automations.stats.active">Active</span>
+                <span class="automation-stat-card__icon automation-stat-card__icon--active">
+                    <img src="/assets/icons/circle-check.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="automation-stat-card__value">12</div>
+            <div class="automation-stat-card__note" data-i18n="automations.stats.runningNormally">Running normally</div>
+        </article>
+
+        <article class="automation-stat-card">
+            <div class="automation-stat-card__top">
+                <span class="automation-stat-card__label" data-i18n="automations.stats.paused">Paused</span>
+                <span class="automation-stat-card__icon automation-stat-card__icon--paused">
+                    <img src="/assets/icons/circle-pause.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="automation-stat-card__value">3</div>
+            <div class="automation-stat-card__note" data-i18n="automations.stats.temporarilyDisabled">Temporarily disabled</div>
+        </article>
+
+        <article class="automation-stat-card">
+            <div class="automation-stat-card__top">
+                <span class="automation-stat-card__label" data-i18n="automations.stats.scenes">Scenes</span>
+                <span class="automation-stat-card__icon automation-stat-card__icon--scenes">
+                    <img src="/assets/icons/layers.svg" alt="" aria-hidden="true">
+                </span>
+            </div>
+            <div class="automation-stat-card__value">6</div>
+            <div class="automation-stat-card__note" data-i18n="automations.stats.savedScenes">Saved scenes</div>
+        </article>
+
+    </section>
+
+    <div class="automations-overview__grid">
+
+        <section class="automations-panel automations-quick-actions">
+            <div class="automations-panel__header">
+                <div>
+                    <h2 data-i18n="automations.quickActions.title">Quick Actions</h2>
+                    <p data-i18n="automations.quickActions.subtitle">Common automation controls</p>
+                </div>
+            </div>
+
+            <div class="quick-actions-grid">
+
+                <button class="quick-action" type="button" disabled>
+                    <span class="quick-action__icon quick-action__icon--scene">
+                        <img src="/assets/icons/layers.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span>
+                        <strong data-i18n="automations.quickActions.createScene">Create Scene</strong>
+                        <small data-i18n="automations.quickActions.createSceneDescription">Combine device actions</small>
+                    </span>
+                </button>
+
+                <button class="quick-action" type="button" disabled>
+                    <span class="quick-action__icon quick-action__icon--automation">
+                        <img src="/assets/icons/workflow.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span>
+                        <strong data-i18n="automations.quickActions.newAutomation">New Automation</strong>
+                        <small data-i18n="automations.quickActions.newAutomationDescription">Set up automatic actions</small>
+                    </span>
+                </button>
+
+                <button class="quick-action" type="button" disabled>
+                    <span class="quick-action__icon quick-action__icon--history">
+                        <img src="/assets/icons/rotate-ccw-clock.svg" alt="" aria-hidden="true">
+                    </span>
+                    <span>
+                        <strong data-i18n="automations.quickActions.viewHistory">View History</strong>
+                        <small data-i18n="automations.quickActions.viewHistoryDescription">Review recent activity</small>
+                    </span>
+                </button>
+
+            </div>
+        </section>
+
+        <section class="automations-panel automations-status">
+            <div class="automations-panel__header">
+                <div>
+                    <h2 data-i18n="automations.status.title">Automation Status</h2>
+                    <p data-i18n="automations.status.subtitle">Current configuration overview</p>
+                </div>
+            </div>
+
+            <div class="automation-status-summary">
+                <div class="automation-status-summary__bar">
+                    <span class="automation-status-summary__active"></span>
+                    <span class="automation-status-summary__paused"></span>
+                </div>
+
+                <div class="automation-status-legend">
+                    <div>
+                        <span class="automation-status-legend__dot automation-status-legend__dot--active"></span>
+                        <span data-i18n="automations.stats.active">Active</span>
+                        <strong>12</strong>
+                    </div>
+                    <div>
+                        <span class="automation-status-legend__dot automation-status-legend__dot--paused"></span>
+                        <span data-i18n="automations.stats.paused">Paused</span>
+                        <strong>3</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="automation-status-footer">
+                <span data-i18n="automations.status.totalConfigured">Total configured</span>
+                <strong>15</strong>
+            </div>
+        </section>
+
+        <section class="automations-panel automations-recent">
+            <div class="automations-panel__header">
+                <div>
+                    <h2 data-i18n="automations.recent.title">Recent Activity</h2>
+                    <p data-i18n="automations.recent.subtitle">Latest automation executions</p>
+                </div>
+            </div>
+
+            <div class="automation-activity-list">
+
+                <article class="automation-activity-item">
+                    <span class="automation-activity-item__mark automation-activity-item__mark--success">✓</span>
+                    <div class="automation-activity-item__content">
+                        <h3 data-i18n="automations.recent.morningLighting">Morning Lighting</h3>
+                        <p data-i18n="automations.recent.morningLightingDescription">Living Room · Lights turned on</p>
+                    </div>
+                    <time>07:00</time>
+                </article>
+
+                <article class="automation-activity-item">
+                    <span class="automation-activity-item__mark automation-activity-item__mark--success">✓</span>
+                    <div class="automation-activity-item__content">
+                        <h3 data-i18n="automations.recent.comfortMode">Comfort Mode</h3>
+                        <p data-i18n="automations.recent.comfortModeDescription">Bedroom · Temperature adjusted</p>
+                    </div>
+                    <time>06:30</time>
+                </article>
+
+                <article class="automation-activity-item">
+                    <span class="automation-activity-item__mark automation-activity-item__mark--success">✓</span>
+                    <div class="automation-activity-item__content">
+                        <h3 data-i18n="automations.recent.nightMode">Night Mode</h3>
+                        <p data-i18n="automations.recent.nightModeDescription">Whole House · Scene activated</p>
+                    </div>
+                    <time>00:15</time>
+                </article>
+
+            </div>
+        </section>
+
+    </div>
+
+</section>

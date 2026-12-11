@@ -1,0 +1,415 @@
+
+.automations-page {
+    width: 100%;
+    min-width: 0;
+}
+
+.automations-page__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.automations-page__subtitle {
+    margin: 8px 0 0;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 14px;
+}
+
+.automations-add-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 0 17px;
+    color: #fff;
+    background: var(--color-primary, #168a68);
+    border: 1px solid var(--color-primary, #168a68);
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    opacity: 0.7;
+}
+
+.automations-add-button > span:first-child {
+    font-size: 21px;
+    line-height: 1;
+}
+
+.automations-stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.automation-stat-card {
+    min-width: 0;
+    padding: 19px 20px;
+    background: var(--color-card, #fff);
+    border: 1px solid var(--color-border, #e7eaf0);
+    border-radius: 12px;
+}
+
+.automation-stat-card__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.automation-stat-card__label {
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.automation-stat-card__icon {
+    display: flex;
+    flex: 0 0 34px;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+}
+
+.automation-stat-card__icon img {
+    width: 18px;
+    height: 18px;
+    opacity: 0.85;
+}
+
+.automation-stat-card__icon--total {
+    background: rgba(22, 138, 104, 0.1);
+}
+
+.automation-stat-card__icon--active {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.automation-stat-card__icon--paused {
+    background: rgba(217, 154, 57, 0.12);
+}
+
+.automation-stat-card__icon--scenes {
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.automation-stat-card__value {
+    margin-top: 13px;
+    color: var(--color-text, #202938);
+    font-size: 30px;
+    font-weight: 650;
+    line-height: 1.15;
+}
+
+.automation-stat-card__note {
+    margin-top: 6px;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 12px;
+}
+
+.automations-overview__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.automations-panel {
+    min-width: 0;
+    padding: 21px;
+    background: var(--color-card, #fff);
+    border: 1px solid var(--color-border, #e7eaf0);
+    border-radius: 12px;
+}
+
+.automations-panel__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.automations-panel__header h2 {
+    margin: 0;
+    color: var(--color-text, #202938);
+    font-size: 16px;
+    font-weight: 650;
+}
+
+.automations-panel__header p {
+    margin: 5px 0 0;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 12px;
+}
+
+.quick-actions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.quick-action {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 0;
+    padding: 13px;
+    text-align: left;
+    background: var(--color-background, #f8fafb);
+    border: 1px solid var(--color-border, #e7eaf0);
+    border-radius: 10px;
+    opacity: 0.75;
+    cursor: default;
+}
+
+.quick-action__icon {
+    display: flex;
+    flex: 0 0 36px;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+}
+
+.quick-action__icon img {
+    width: 19px;
+    height: 19px;
+}
+
+.quick-action__icon--scene {
+    background: rgba(139, 92, 246, 0.1);
+}
+
+.quick-action__icon--automation {
+    background: rgba(22, 138, 104, 0.1);
+}
+
+.quick-action__icon--history {
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.quick-action > span:last-child {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.quick-action strong {
+    overflow: hidden;
+    color: var(--color-text, #202938);
+    font-size: 12px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.quick-action small {
+    overflow: hidden;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 10px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.automation-status-summary {
+    padding: 10px 0 18px;
+}
+
+.automation-status-summary__bar {
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    height: 11px;
+    background: #edf0f3;
+    border-radius: 10px;
+}
+
+.automation-status-summary__active {
+    width: 80%;
+    background: #168a68;
+}
+
+.automation-status-summary__paused {
+    flex: 1;
+    background: #e5b34d;
+}
+
+.automation-status-legend {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 20px;
+}
+
+.automation-status-legend > div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 12px;
+}
+
+.automation-status-legend strong {
+    margin-left: auto;
+    color: var(--color-text, #202938);
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.automation-status-legend__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.automation-status-legend__dot--active {
+    background: #168a68;
+}
+
+.automation-status-legend__dot--paused {
+    background: #e5b34d;
+}
+
+.automation-status-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 14px;
+    border-top: 1px solid var(--color-border, #e7eaf0);
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 12px;
+}
+
+.automation-status-footer strong {
+    color: var(--color-text, #202938);
+    font-size: 14px;
+}
+
+.automations-recent {
+    grid-column: 1 / -1;
+}
+
+.automation-activity-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.automation-activity-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 62px;
+    border-bottom: 1px solid var(--color-border, #e7eaf0);
+}
+
+.automation-activity-item:last-child {
+    border-bottom: 0;
+}
+
+.automation-activity-item__mark {
+    display: flex;
+    flex: 0 0 28px;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.automation-activity-item__mark--success {
+    color: #168a68;
+    background: rgba(22, 138, 104, 0.1);
+}
+
+.automation-activity-item__content {
+    flex: 1;
+    min-width: 0;
+}
+
+.automation-activity-item__content h3 {
+    overflow: hidden;
+    margin: 0;
+    color: var(--color-text, #202938);
+    font-size: 13px;
+    font-weight: 600;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.automation-activity-item__content p {
+    overflow: hidden;
+    margin: 5px 0 0;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 11px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.automation-activity-item time {
+    flex: 0 0 auto;
+    color: var(--color-text-secondary, #7b8492);
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1100px) {
+    .automations-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .automations-overview__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .automations-recent {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 700px) {
+    .automations-page__header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .automations-add-button {
+        align-self: flex-start;
+    }
+
+    .quick-actions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .automations-panel {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 450px) {
+    .automations-stats {
+        gap: 10px;
+    }
+
+    .automation-stat-card {
+        padding: 15px;
+    }
+
+    .automation-stat-card__label {
+        font-size: 11px;
+    }
+
+    .automation-stat-card__value {
+        font-size: 25px;
+    }
+}

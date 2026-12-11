@@ -11,6 +11,7 @@
         "network": "Network",
         "zones": "Zones",
         "schedules": "Schedules",
+        "automations": "Automations",
         "energy": "Energy",
         "climate": "Climate",
         "security": "Security",
@@ -657,6 +658,46 @@
             "temperatureSetTo22": "Temperature set to 22°C",
             "hallwayLightsOff": "Hallway Lights Off",
             "executedSuccessfully": "Executed successfully"
+        }
+    },
+    "automations": {
+        "title": "Automations",
+        "subtitle": "Manage your smart home automations and scenes.",
+        "createAutomation": "Create Automation",
+        "stats": {
+            "total": "Total Automations",
+            "allConfigured": "All configured automations",
+            "active": "Active",
+            "runningNormally": "Running normally",
+            "paused": "Paused",
+            "temporarilyDisabled": "Temporarily disabled",
+            "scenes": "Scenes",
+            "savedScenes": "Saved scenes"
+        },
+        "quickActions": {
+            "title": "Quick Actions",
+            "subtitle": "Common automation controls",
+            "createScene": "Create Scene",
+            "createSceneDescription": "Combine device actions",
+            "newAutomation": "New Automation",
+            "newAutomationDescription": "Set up automatic actions",
+            "viewHistory": "View History",
+            "viewHistoryDescription": "Review recent activity"
+        },
+        "status": {
+            "title": "Automation Status",
+            "subtitle": "Current configuration overview",
+            "totalConfigured": "Total configured"
+        },
+        "recent": {
+            "title": "Recent Activity",
+            "subtitle": "Latest automation executions",
+            "morningLighting": "Morning Lighting",
+            "morningLightingDescription": "Living Room · Lights turned on",
+            "comfortMode": "Comfort Mode",
+            "comfortModeDescription": "Bedroom · Temperature adjusted",
+            "nightMode": "Night Mode",
+            "nightModeDescription": "Whole House · Scene activated"
         }
     }
 }

@@ -124,6 +124,11 @@
     -webkit-mask-image: url("/assets/icons/calendar-1.svg");
 }
 
+.nav-icon--automations {
+    mask-image: url("/assets/icons/workflow.svg");
+    -webkit-mask-image: url("/assets/icons/workflow.svg");
+}
+
 .nav-icon--energy {
     mask-image: url("/assets/icons/zap.svg");
     -webkit-mask-image: url("/assets/icons/zap.svg");

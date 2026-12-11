@@ -11,6 +11,7 @@
         "network": "Сеть",
         "zones": "Зоны",
         "schedules": "Расписания",
+        "automations": "Автоматизация",
         "energy": "Энергия",
         "climate": "Климат",
         "security": "Безопасность",
@@ -657,6 +658,46 @@
             "temperatureSetTo22": "Температура установлена на 22°C",
             "hallwayLightsOff": "Освещение в коридоре выключено",
             "executedSuccessfully": "Успешно выполнено"
+        }
+    },
+    "automations": {
+        "title": "Автоматизация",
+        "subtitle": "Управляйте автоматизациями и сценами умного дома.",
+        "createAutomation": "Создать автоматизацию",
+        "stats": {
+            "total": "Всего автоматизаций",
+            "allConfigured": "Все настроенные автоматизации",
+            "active": "Активные",
+            "runningNormally": "Работают в обычном режиме",
+            "paused": "Приостановленные",
+            "temporarilyDisabled": "Временно отключены",
+            "scenes": "Сцены",
+            "savedScenes": "Сохранённые сцены"
+        },
+        "quickActions": {
+            "title": "Быстрые действия",
+            "subtitle": "Основные инструменты управления автоматизацией",
+            "createScene": "Создать сцену",
+            "createSceneDescription": "Объединить действия устройств",
+            "newAutomation": "Новая автоматизация",
+            "newAutomationDescription": "Настроить автоматические действия",
+            "viewHistory": "История",
+            "viewHistoryDescription": "Просмотр последних событий"
+        },
+        "status": {
+            "title": "Состояние автоматизаций",
+            "subtitle": "Обзор текущей конфигурации",
+            "totalConfigured": "Всего настроено"
+        },
+        "recent": {
+            "title": "Последняя активность",
+            "subtitle": "Последние выполнения автоматизаций",
+            "morningLighting": "Утреннее освещение",
+            "morningLightingDescription": "Гостиная · Освещение включено",
+            "comfortMode": "Комфортный режим",
+            "comfortModeDescription": "Спальня · Температура изменена",
+            "nightMode": "Ночной режим",
+            "nightModeDescription": "Весь дом · Сцена активирована"
         }
     }
 }
