@@ -225,9 +225,28 @@
     height: 42px;
     flex-shrink: 0;
     border-radius: 11px;
-    background: var(--color-background, #f3f5f8);
-    color: var(--color-text-secondary, #7b8491);
-    font-size: 22px;
+    background: var(--cloud-accent-soft);
+    color: var(--cloud-accent);
+}
+
+.cloud-device-icon img {
+    display: none;
+}
+
+.cloud-device-icon::before {
+    content: "";
+    display: block;
+    width: 22px;
+    height: 22px;
+    background-color: currentColor;
+    mask-image: url("/assets/icons/cloud.svg");
+    mask-position: center;
+    mask-size: contain;
+    mask-repeat: no-repeat;
+    -webkit-mask-image: url("/assets/icons/cloud.svg");
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
 }
 
 .cloud-device-info {
