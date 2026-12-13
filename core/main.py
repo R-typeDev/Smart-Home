@@ -66,6 +66,12 @@ app.mount(
 )
 
 
+# Favicon.
+@app.get("/favicon.svg", include_in_schema=False)
+def favicon():
+    return FileResponse(WEB_DIR / "favicon.svg", media_type="image/svg+xml")
+
+
 # SPA fallback.
 @app.get("/")
 @app.get("/{full_path:path}")
