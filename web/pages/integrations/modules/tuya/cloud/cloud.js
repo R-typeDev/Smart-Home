@@ -182,12 +182,6 @@ function renderDevices(container, devices) {
         return `
             <article class="cloud-device">
                 <div class="cloud-device-icon">
-                    <img
-                        src="/assets/icons/cloud.svg"
-                        alt="Tuya Cloud"
-                        width="24"
-                        height="24"
-                    >
                 </div>
 
                 <div class="cloud-device-info">

@@ -205,14 +205,14 @@
 
 .integration-connection-icon--local {
     color: #168A68;
-    mask-image: url("/assets/icons/Local.svg");
-    -webkit-mask-image: url("/assets/icons/Local.svg");
+    mask-image: url("/assets/icons/house-cog.svg");
+    -webkit-mask-image: url("/assets/icons/house-cog.svg");
 }
 
 .integration-connection-icon--cloud {
     color: #2878d0;
-    mask-image: url("/assets/icons/Cloud.svg");
-    -webkit-mask-image: url("/assets/icons/Cloud.svg");
+    mask-image: url("/assets/icons/cloud-cog.svg");
+    -webkit-mask-image: url("/assets/icons/cloud-cog.svg");
 }
 
 /* Method detail cards */

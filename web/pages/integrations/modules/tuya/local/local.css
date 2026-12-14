@@ -214,7 +214,16 @@
     border-radius: 11px;
     background: rgba(22, 138, 104, 0.1);
     color: #168a68;
-    font-size: 23px;
+    font-size: 0;
+}
+
+.local-device-icon::before {
+    content: "";
+    width: 23px;
+    height: 23px;
+    background-color: currentColor;
+    mask: url("/assets/icons/house-cog.svg") center / contain no-repeat;
+    -webkit-mask: url("/assets/icons/house-cog.svg") center / contain no-repeat;
 }
 
 .local-device-info {

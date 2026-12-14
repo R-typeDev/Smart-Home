@@ -89,7 +89,7 @@ function renderDevices(container, devices, onTest) {
 
         return `
             <article class="local-device" data-device-id="${escapeHtml(device.id)}">
-                <div class="local-device-icon">⌂</div>
+                <div class="local-device-icon"></div>
 
                 <div class="local-device-info">
                     <strong class="local-device-name">
