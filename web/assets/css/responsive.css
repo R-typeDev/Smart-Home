@@ -1,0 +1,40 @@
+
+/* Application layout and header notifications */
+
+@media (max-width: 700px) {
+    .app-header {
+        padding: 12px 16px;
+    }
+
+    .app-body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-basis: auto;
+        padding: 8px;
+        border-right: 0;
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .navigation {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .navigation__link {
+        padding: 9px 10px;
+    }
+
+    .app-content {
+        padding: 20px 16px;
+    }
+
+    .notification-menu__dropdown {
+        position: fixed;
+        top: 76px;
+        right: 16px;
+        width: 360px;
+    }
+}

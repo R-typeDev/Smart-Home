@@ -22,18 +22,34 @@ export async function loadPage(page) {
 
         content.innerHTML = await response.text();
 
-        let stylesheet = document.querySelector(
-            `link[data-page-css="${page.name}"]`
-        );
+        // Load the current page stylesheet.
+        let stylesheet = document.querySelector("link[data-page-css]");
 
         if (!stylesheet) {
             stylesheet = document.createElement("link");
             stylesheet.rel = "stylesheet";
-            stylesheet.dataset.pageCss = page.name;
+            stylesheet.dataset.pageCss = "active";
             document.head.append(stylesheet);
         }
 
-        stylesheet.href = page.css;
+        // Wait for the new stylesheet to load.
+        await new Promise((resolve, reject) => {
+            stylesheet.onload = resolve;
+            stylesheet.onerror = () => {
+                reject(new Error(`Stylesheet failed to load: ${page.css}`));
+            };
+
+            stylesheet.href = page.css;
+        });
+
+        // Keep responsive styles after the page stylesheet.
+        const responsiveStylesheet = document.querySelector(
+            "#responsive-stylesheet"
+        );
+
+        if (responsiveStylesheet) {
+            document.head.append(responsiveStylesheet);
+        }
 
         const pageModule = await import(page.js);
 

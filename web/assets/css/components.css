@@ -1,5 +1,5 @@
 
-/* Notifications header */
+/* Header notifications */
 
 .notification-menu {
     position: relative;
@@ -207,13 +207,4 @@
 
 .notification-menu__all:hover {
     background: var(--color-background, #f0f4fa);
-}
-
-@media (max-width: 700px) {
-    .notification-menu__dropdown {
-        position: fixed;
-        top: 76px;
-        right: 16px;
-        width: 360px;
-    }
 }
