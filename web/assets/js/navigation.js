@@ -82,44 +82,44 @@ const pages = {
 
     "/schedules": {
         name: "schedule-overview",
-        html: "/pages/Schedules/overview/overview.html",
-        js: "/pages/Schedules/overview/overview.js",
-        css: "/pages/Schedules/overview/overview.css"
+        html: "/pages/schedules/overview/overview.html",
+        js: "/pages/schedules/overview/overview.js",
+        css: "/pages/schedules/overview/overview.css"
     },
 
     "/schedules/calendar": {
         name: "schedule-calendar",
-        html: "/pages/Schedules/calendar/calendar.html",
-        js: "/pages/Schedules/calendar/calendar.js",
-        css: "/pages/Schedules/calendar/calendar.css"
+        html: "/pages/schedules/calendar/calendar.html",
+        js: "/pages/schedules/calendar/calendar.js",
+        css: "/pages/schedules/calendar/calendar.css"
     },
 
     "/schedules/schedule": {
         name: "schedule-list",
-        html: "/pages/Schedules/schedule/schedule.html",
-        js: "/pages/Schedules/schedule/schedule.js",
-        css: "/pages/Schedules/schedule/schedule.css"
+        html: "/pages/schedules/schedule/schedule.html",
+        js: "/pages/schedules/schedule/schedule.js",
+        css: "/pages/schedules/schedule/schedule.css"
     },
 
     "/schedules/history": {
         name: "schedule-history",
-        html: "/pages/Schedules/history/history.html",
-        js: "/pages/Schedules/history/history.js",
-        css: "/pages/Schedules/history/history.css"
+        html: "/pages/schedules/history/history.html",
+        js: "/pages/schedules/history/history.js",
+        css: "/pages/schedules/history/history.css"
     },
 
     "/automations": {
         name: "automations",
-        html: "/pages/Automations/automations.html",
-        js: "/pages/Automations/automations.js",
-        css: "/pages/Automations/automations.css"
+        html: "/pages/automations/automations.html",
+        js: "/pages/automations/automations.js",
+        css: "/pages/automations/automations.css"
     },
 
     "/energy": {
         name: "energy",
-        html: "/pages/Energy/energy.html",
-        js: "/pages/Energy/energy.js",
-        css: "/pages/Energy/energy.css"
+        html: "/pages/energy/energy.html",
+        js: "/pages/energy/energy.js",
+        css: "/pages/energy/energy.css"
     },
 
     "/climate": {
@@ -131,37 +131,37 @@ const pages = {
 
     "/security": {
         name: "security-overview",
-        html: "/pages/Security/overview/overview.html",
-        js: "/pages/Security/overview/overview.js",
-        css: "/pages/Security/overview/overview.css"
+        html: "/pages/security/overview/overview.html",
+        js: "/pages/security/overview/overview.js",
+        css: "/pages/security/overview/overview.css"
     },
 
     "/security/alarm": {
         name: "security-alarm",
-        html: "/pages/Security/alarm/alarm.html",
-        js: "/pages/Security/alarm/alarm.js",
-        css: "/pages/Security/alarm/alarm.css"
+        html: "/pages/security/alarm/alarm.html",
+        js: "/pages/security/alarm/alarm.js",
+        css: "/pages/security/alarm/alarm.css"
     },
 
     "/security/sensors": {
         name: "security-sensors",
-        html: "/pages/Security/sensors/sensors.html",
-        js: "/pages/Security/sensors/sensors.js",
-        css: "/pages/Security/sensors/sensors.css"
+        html: "/pages/security/sensors/sensors.html",
+        js: "/pages/security/sensors/sensors.js",
+        css: "/pages/security/sensors/sensors.css"
     },
 
     "/security/alerts": {
         name: "security-alerts",
-        html: "/pages/Security/alerts/alerts.html",
-        js: "/pages/Security/alerts/alerts.js",
-        css: "/pages/Security/alerts/alerts.css"
+        html: "/pages/security/alerts/alerts.html",
+        js: "/pages/security/alerts/alerts.js",
+        css: "/pages/security/alerts/alerts.css"
     },
 
     "/security/history": {
         name: "security-history",
-        html: "/pages/Security/history/history.html",
-        js: "/pages/Security/history/history.js",
-        css: "/pages/Security/history/history.css"
+        html: "/pages/security/history/history.html",
+        js: "/pages/security/history/history.js",
+        css: "/pages/security/history/history.css"
     },
 
     "/integrations": {
