@@ -7,6 +7,9 @@
     --color-border: #dfe5ec;
     --color-surface: #ffffff;
     --color-muted: #687386;
+    --color-background: #f3f5f8;
+    --color-text: #202938;
+    --color-text-secondary: #687386;
     --radius: 10px;
 }
 
