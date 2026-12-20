@@ -2,6 +2,8 @@
 import { loadPage } from "./component-loader.js";
 import { applyTranslations } from "./i18n.js";
 
+let currentRoutePath = null;
+
 const pages = {
     "/dashboard": {
         name: "dashboard",
@@ -344,9 +346,15 @@ function resolveRoute(path) {
 async function navigate(path, updateHistory = true) {
     const route = resolveRoute(path);
 
+    if (currentRoutePath === route.path) {
+        return;
+    }
+
     if (updateHistory) {
         history.pushState({}, "", route.path);
     }
+
+    currentRoutePath = route.path;
 
     document.querySelectorAll("a[data-route]").forEach((link) => {
         const linkRoute = link.dataset.route;
