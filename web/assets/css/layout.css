@@ -100,8 +100,8 @@
 }
 
 .nav-icon--dashboard {
-    mask-image: url("/assets/icons/dashboard.svg");
-    -webkit-mask-image: url("/assets/icons/dashboard.svg");
+    mask-image: url("/assets/icons/layout-dashboard.svg");
+    -webkit-mask-image: url("/assets/icons/layout-dashboard.svg");
 }
 
 .nav-icon--devices {
@@ -115,8 +115,8 @@
 }
 
 .nav-icon--zones {
-    mask-image: url("/assets/icons/zones.svg");
-    -webkit-mask-image: url("/assets/icons/zones.svg");
+    mask-image: url("/assets/icons/land-plot.svg");
+    -webkit-mask-image: url("/assets/icons/land-plot.svg");
 }
 
 .nav-icon--schedules {
@@ -145,8 +145,8 @@
 }
 
 .nav-icon--integrations {
-    mask-image: url("/assets/icons/integrations.svg");
-    -webkit-mask-image: url("/assets/icons/integrations.svg");
+    mask-image: url("/assets/icons/scratch-blocks.svg");
+    -webkit-mask-image: url("/assets/icons/scratch-blocks.svg");
 }
 
 .nav-icon--settings {

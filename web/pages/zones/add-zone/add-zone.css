@@ -201,7 +201,7 @@
 }
 
 .add-zone-icon-option[data-icon="zones"] {
-    --zone-icon: url("/assets/icons/zones.svg");
+    --zone-icon: url("/assets/icons/land-plot.svg");
 }
 
 .add-zone-icon-option:hover {
