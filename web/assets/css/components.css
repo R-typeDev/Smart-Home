@@ -28,10 +28,19 @@
     background: var(--color-background, #f0f4fa);
 }
 
-.notification-menu__trigger svg {
+.notification-menu__icon {
     display: block;
     width: 23px;
     height: 23px;
+    background-color: currentColor;
+    mask-image: url("/assets/icons/bell.svg");
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+    -webkit-mask-image: url("/assets/icons/bell.svg");
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
 }
 
 .notification-menu__badge {
