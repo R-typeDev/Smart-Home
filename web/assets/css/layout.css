@@ -72,7 +72,9 @@
     text-decoration: none;
     transition:
         color 0.2s ease,
-        background-color 0.2s ease;
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+    border-left: 3px solid transparent;
 }
 
 .navigation__link:hover {
@@ -80,7 +82,8 @@
 }
 
 .navigation__link[aria-current="page"] {
-    background: #e8f1fc;
+    border-left-color: var(--color-primary);
+    background: #e8f5f0;
     color: var(--color-primary);
     font-weight: 700;
 }
