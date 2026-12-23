@@ -356,14 +356,13 @@ async function navigate(path, updateHistory = true) {
 
     currentRoutePath = route.path;
 
+    const routePathname = route.path.split("#")[0];
+
     document.querySelectorAll("a[data-route]").forEach((link) => {
         const linkRoute = link.dataset.route;
 
-        const isActive = linkRoute === route.path ||
-            (linkRoute === "/schedules" &&
-                route.path.startsWith("/schedules/")) ||
-            (linkRoute === "/security" &&
-                route.path.startsWith("/security/"));
+        const isActive = routePathname === linkRoute ||
+            routePathname.startsWith(`${linkRoute}/`);
 
         if (isActive) {
             link.setAttribute("aria-current", "page");
