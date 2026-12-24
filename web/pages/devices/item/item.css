@@ -127,6 +127,28 @@
     border-color: #1b65b5;
 }
 
+/* Power toggle */
+
+.device-command-list button[data-command="power-toggle"].is-turn-on {
+    background: #168a68;
+    border-color: #168a68;
+}
+
+.device-command-list button[data-command="power-toggle"].is-turn-on:hover:not(:disabled) {
+    background: #117253;
+    border-color: #117253;
+}
+
+.device-command-list button[data-command="power-toggle"].is-turn-off {
+    background: #dc4545;
+    border-color: #dc4545;
+}
+
+.device-command-list button[data-command="power-toggle"].is-turn-off:hover:not(:disabled) {
+    background: #bd3535;
+    border-color: #bd3535;
+}
+
 .device-command-list button:disabled,
 #device-power-toggle:disabled {
     opacity: 0.55;

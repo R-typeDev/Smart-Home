@@ -226,6 +226,9 @@ export async function init() {
                     ? "Turn off"
                     : "Turn on";
 
+        button.classList.toggle("is-turn-off", currentPower === true);
+        button.classList.toggle("is-turn-on", currentPower === false);
+
         button.disabled =
             currentPower === null ||
             controlInProgress ||
