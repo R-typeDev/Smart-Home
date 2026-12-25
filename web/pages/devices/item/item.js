@@ -64,6 +64,8 @@ export async function init() {
     elements.description.textContent = "Loading device information...";
     elements.powerToggle.hidden = true;
 
+    updateConnectionStatus(null);
+
     try {
         const response = await fetch(
             `/api/devices/${encodeURIComponent(deviceId)}`
@@ -236,6 +238,19 @@ export async function init() {
             deviceOnline === false;
     }
 
+    function updateConnectionStatus(online) {
+        elements.connection.textContent =
+            online === true
+                ? "Online"
+                : online === false
+                    ? "Offline"
+                    : "Unknown";
+
+        elements.connection.classList.toggle("is-online", online === true);
+        elements.connection.classList.toggle("is-offline", online === false);
+        elements.connection.classList.toggle("is-unknown", online === null);
+    }
+
     async function refreshStatus() {
         try {
             const response = await fetch(
@@ -251,13 +266,7 @@ export async function init() {
             const status = await response.json();
 
             deviceOnline = status.online;
-
-            elements.connection.textContent =
-                status.online === true
-                    ? "Online"
-                    : status.online === false
-                        ? "Offline"
-                        : "Unknown";
+            updateConnectionStatus(deviceOnline);
 
             if (typeof status.power === "boolean") {
                 currentPower = status.power;
@@ -274,7 +283,7 @@ export async function init() {
             deviceOnline = null;
             currentPower = null;
 
-            elements.connection.textContent = "Unknown";
+            updateConnectionStatus(null);
             updateCommandButtons();
 
             elements.controlMessage.textContent =
@@ -348,6 +357,8 @@ export async function init() {
         elements.error.hidden = false;
         elements.controls.hidden = true;
         elements.powerItem.hidden = true;
+
+        updateConnectionStatus(null);
 
         if (refreshTimer !== null) {
             window.clearInterval(refreshTimer);
