@@ -251,6 +251,23 @@ export async function init() {
         elements.connection.classList.toggle("is-unknown", online === null);
     }
 
+    function updatePowerStatus(power) {
+        currentPower = typeof power === "boolean" ? power : null;
+
+        elements.power.textContent =
+            currentPower === true
+                ? "On"
+                : currentPower === false
+                    ? "Off"
+                    : "Unknown";
+
+        elements.power.classList.toggle("is-on", currentPower === true);
+        elements.power.classList.toggle("is-off", currentPower === false);
+        elements.power.classList.toggle("is-unknown", currentPower === null);
+
+        elements.powerItem.hidden = false;
+    }
+
     async function refreshStatus() {
         try {
             const response = await fetch(
@@ -267,23 +284,15 @@ export async function init() {
 
             deviceOnline = status.online;
             updateConnectionStatus(deviceOnline);
-
-            if (typeof status.power === "boolean") {
-                currentPower = status.power;
-                elements.powerItem.hidden = false;
-                elements.power.textContent = status.power ? "On" : "Off";
-            } else {
-                currentPower = null;
-                elements.powerItem.hidden = true;
-            }
+            updatePowerStatus(status.power);
 
             updateCommandButtons();
             elements.controlMessage.textContent = "";
         } catch (error) {
             deviceOnline = null;
-            currentPower = null;
 
             updateConnectionStatus(null);
+            updatePowerStatus(null);
             updateCommandButtons();
 
             elements.controlMessage.textContent =

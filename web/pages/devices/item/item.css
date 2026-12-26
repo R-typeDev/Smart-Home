@@ -86,15 +86,18 @@
     font-weight: 600;
 }
 
-#device-connection.is-online {
+#device-connection.is-online,
+#device-power.is-on {
     color: #168a68;
 }
 
-#device-connection.is-offline {
+#device-connection.is-offline,
+#device-power.is-off {
     color: #dc4545;
 }
 
-#device-connection.is-unknown {
+#device-connection.is-unknown,
+#device-power.is-unknown {
     color: var(--color-muted, #777777);
 }
 
