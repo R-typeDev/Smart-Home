@@ -82,22 +82,26 @@
 }
 
 #device-connection,
-#device-power {
+#device-power,
+#device-enabled {
     font-weight: 600;
 }
 
 #device-connection.is-online,
-#device-power.is-on {
+#device-power.is-on,
+#device-enabled.is-enabled {
     color: #168a68;
 }
 
 #device-connection.is-offline,
-#device-power.is-off {
+#device-power.is-off,
+#device-enabled.is-disabled {
     color: #dc4545;
 }
 
 #device-connection.is-unknown,
-#device-power.is-unknown {
+#device-power.is-unknown,
+#device-enabled.is-unknown {
     color: var(--color-muted, #777777);
 }
 

@@ -65,6 +65,7 @@ export async function init() {
     elements.powerToggle.hidden = true;
 
     updateConnectionStatus(null);
+    updateEnabledStatus(null);
 
     try {
         const response = await fetch(
@@ -109,8 +110,7 @@ export async function init() {
         elements.model.textContent = device.model || "—";
         elements.integration.textContent = device.integration_id || "—";
 
-        elements.enabled.textContent =
-            Number(device.enabled) === 1 ? "Enabled" : "Disabled";
+        updateEnabledStatus(device.enabled);
 
         elements.description.hidden = true;
     }
@@ -268,6 +268,28 @@ export async function init() {
         elements.powerItem.hidden = false;
     }
 
+    function updateEnabledStatus(enabled) {
+        const isEnabled =
+            enabled === 1 || enabled === "1" || enabled === true;
+
+        const isDisabled =
+            enabled === 0 || enabled === "0" || enabled === false;
+
+        elements.enabled.textContent =
+            isEnabled
+                ? "Enabled"
+                : isDisabled
+                    ? "Disabled"
+                    : "Unknown";
+
+        elements.enabled.classList.toggle("is-enabled", isEnabled);
+        elements.enabled.classList.toggle("is-disabled", isDisabled);
+        elements.enabled.classList.toggle(
+            "is-unknown",
+            !isEnabled && !isDisabled
+        );
+    }
+
     async function refreshStatus() {
         try {
             const response = await fetch(
@@ -368,6 +390,7 @@ export async function init() {
         elements.powerItem.hidden = true;
 
         updateConnectionStatus(null);
+        updateEnabledStatus(null);
 
         if (refreshTimer !== null) {
             window.clearInterval(refreshTimer);
