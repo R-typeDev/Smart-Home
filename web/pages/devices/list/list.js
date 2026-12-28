@@ -83,6 +83,10 @@ export function init() {
             ? t("devices.active")
             : t("devices.disabled");
 
+        if (!enabled) {
+            row.classList.add("devices-list__item--disabled");
+        }
+
         row.append(link, status);
 
         return row;
