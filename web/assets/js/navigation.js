@@ -166,11 +166,18 @@ const pages = {
         css: "/pages/security/history/history.css"
     },
 
-    "/integrations": {
+    "/extensions": {
+        name: "extensions",
+        html: "/pages/extensions/extensions.html",
+        js: "/pages/extensions/extensions.js",
+        css: "/pages/extensions/extensions.css"
+    },
+
+    "/extensions/integrations": {
         name: "integrations",
-        html: "/pages/integrations/integrations.html",
-        js: "/pages/integrations/integrations.js",
-        css: "/pages/integrations/integrations.css"
+        html: "/pages/extensions/integrations/integrations.html",
+        js: "/pages/extensions/integrations/integrations.js",
+        css: "/pages/extensions/integrations/integrations.css"
     },
 
     "/settings": {
@@ -252,58 +259,50 @@ const pages = {
 };
 
 const integrationPages = {
-    "#tplink": {
+    "/extensions/integrations/tplink": {
         name: "tplink",
-        html: "/pages/integrations/modules/tplink/tplink.html",
-        js: "/pages/integrations/modules/tplink/tplink.js",
-        css: "/pages/integrations/modules/tplink/tplink.css"
+        html: "/pages/extensions/integrations/modules/tplink/tplink.html",
+        js: "/pages/extensions/integrations/modules/tplink/tplink.js",
+        css: "/pages/extensions/integrations/modules/tplink/tplink.css"
     },
 
-    "#tuya": {
+    "/extensions/integrations/tuya": {
         name: "tuya",
-        html: "/pages/integrations/modules/tuya/tuya.html",
-        js: "/pages/integrations/modules/tuya/tuya.js",
-        css: "/pages/integrations/modules/tuya/tuya.css"
+        html: "/pages/extensions/integrations/modules/tuya/tuya.html",
+        js: "/pages/extensions/integrations/modules/tuya/tuya.js",
+        css: "/pages/extensions/integrations/modules/tuya/tuya.css"
     },
 
-    "#tuya/cloud": {
+    "/extensions/integrations/tuya/cloud": {
         name: "tuya-cloud",
-        html: "/pages/integrations/modules/tuya/cloud/cloud.html",
-        js: "/pages/integrations/modules/tuya/cloud/cloud.js",
-        css: "/pages/integrations/modules/tuya/cloud/cloud.css"
+        html: "/pages/extensions/integrations/modules/tuya/cloud/cloud.html",
+        js: "/pages/extensions/integrations/modules/tuya/cloud/cloud.js",
+        css: "/pages/extensions/integrations/modules/tuya/cloud/cloud.css"
     },
 
-    "#tuya/local": {
+    "/extensions/integrations/tuya/local": {
         name: "tuya-local",
-        html: "/pages/integrations/modules/tuya/local/local.html",
-        js: "/pages/integrations/modules/tuya/local/local.js",
-        css: "/pages/integrations/modules/tuya/local/local.css"
+        html: "/pages/extensions/integrations/modules/tuya/local/local.html",
+        js: "/pages/extensions/integrations/modules/tuya/local/local.js",
+        css: "/pages/extensions/integrations/modules/tuya/local/local.css"
     },
 
-    "#tplink/router": {
+    "/extensions/integrations/tplink/router": {
         name: "tplink-router",
-        html: "/pages/integrations/modules/tplink/router/router.html",
-        js: "/pages/integrations/modules/tplink/router/router.js",
-        css: "/pages/integrations/modules/tplink/router/router.css"
+        html: "/pages/extensions/integrations/modules/tplink/router/router.html",
+        js: "/pages/extensions/integrations/modules/tplink/router/router.js",
+        css: "/pages/extensions/integrations/modules/tplink/router/router.css"
     }
 };
 
 function resolveRoute(path) {
-    const [rawPathname, hash = ""] = path.split("#");
+    const pathname = path.split("?")[0].replace(/\/+$/, "") || "/";
 
-    const pathname = rawPathname.length > 1
-        ? rawPathname.replace(/\/+$/, "")
-        : rawPathname;
-
-    if (pathname === "/integrations" && hash) {
-        const integrationPage = integrationPages[`#${hash}`];
-
-        if (integrationPage) {
-            return {
-                path: `${pathname}#${hash}`,
-                page: integrationPage
-            };
-        }
+    if (integrationPages[pathname]) {
+        return {
+            path: pathname,
+            page: integrationPages[pathname]
+        };
     }
 
     if (pages[pathname]) {
@@ -356,7 +355,7 @@ async function navigate(path, updateHistory = true) {
 
     currentRoutePath = route.path;
 
-    const routePathname = route.path.split("#")[0];
+    const routePathname = route.path;
 
     document.querySelectorAll("a[data-route]").forEach((link) => {
         const linkRoute = link.dataset.route;
@@ -395,16 +394,16 @@ export function startNavigation() {
     });
 
     window.addEventListener("popstate", () => {
-        navigate(location.pathname + location.hash, false);
+        navigate(location.pathname, false);
     });
 
     window.addEventListener("language:changed", () => {
         applyTranslations();
     });
 
-    const route = resolveRoute(location.pathname + location.hash);
+    const route = resolveRoute(location.pathname);
 
-    if (location.pathname + location.hash !== route.path) {
+    if (location.pathname !== route.path) {
         history.replaceState({}, "", route.path);
     }
 

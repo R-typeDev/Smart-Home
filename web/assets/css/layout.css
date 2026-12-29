@@ -147,6 +147,11 @@
     -webkit-mask-image: url("/assets/icons/shield.svg");
 }
 
+.nav-icon--extensions {
+    mask-image: url("/assets/icons/blocks.svg");
+    -webkit-mask-image: url("/assets/icons/blocks.svg");
+}
+
 .nav-icon--integrations {
     mask-image: url("/assets/icons/scratch-blocks.svg");
     -webkit-mask-image: url("/assets/icons/scratch-blocks.svg");

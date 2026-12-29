@@ -3,8 +3,8 @@ PLATFORM_CATALOG = [
         "id": "tplink",
         "name_key": "integrations.tplinkPlatform",
         "description_key": "integrations.tplinkPlatformDescription",
-        "logo": "/pages/integrations/modules/tplink/logo.svg",
-        "route": "/integrations#tplink",
+        "logo": "/pages/extensions/integrations/modules/tplink/logo.svg",
+        "route": "/extensions/integrations/tplink",
         "methods": [
             {
                 "id": "tplink_local",
@@ -12,7 +12,7 @@ PLATFORM_CATALOG = [
                 "description_key": "integrations.tplinkRouterDescription",
                 "connection_type": "local",
                 "icon": "network",
-                "route": "/integrations#tplink/router",
+                "route": "/extensions/integrations/tplink/router",
             },
         ],
     },
@@ -20,8 +20,8 @@ PLATFORM_CATALOG = [
         "id": "tuya",
         "name_key": "integrations.tuya",
         "description_key": "integrations.tuyaDescription",
-        "logo": "/pages/integrations/modules/tuya/logo.png",
-        "route": "/integrations#tuya",
+        "logo": "/pages/extensions/integrations/modules/tuya/logo.png",
+        "route": "/extensions/integrations/tuya",
         "methods": [
             {
                 "id": "tuya_cloud",
@@ -29,7 +29,7 @@ PLATFORM_CATALOG = [
                 "description_key": "integrations.cloudDescription",
                 "connection_type": "cloud",
                 "icon": "cloud",
-                "route": "/integrations#tuya/cloud",
+                "route": "/extensions/integrations/tuya/cloud",
             },
             {
                 "id": "tuya_local",
@@ -37,7 +37,7 @@ PLATFORM_CATALOG = [
                 "description_key": "integrations.localDescription",
                 "connection_type": "local",
                 "icon": "network",
-                "route": "/integrations#tuya/local",
+                "route": "/extensions/integrations/tuya/local",
             },
         ],
     },

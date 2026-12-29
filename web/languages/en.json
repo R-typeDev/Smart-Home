@@ -15,7 +15,7 @@
         "energy": "Energy",
         "climate": "Climate",
         "security": "Security",
-        "integrations": "Integrations",
+        "extensions": "Extensions",
         "settings": "Settings"
     },
     "dashboard": {
@@ -383,6 +383,10 @@
             "title": "Security",
             "description": "Monitor and manage your home security system."
         },
+        "extensions": {
+            "title": "Extensions",
+            "description": "Manage optional extensions for your Smart Home system."
+        },
         "integrations": {
             "title": "Integrations",
             "description": "Manage integrations connecting Smart Home to devices and services."
@@ -440,6 +444,14 @@
                 "other": "Other"
             }
         }
+    },
+    "extensions": {
+        "title": "Extensions",
+        "description": "Expand your Smart Home system with additional capabilities.",
+        "integrations": "Integrations",
+        "integrationsDescription": "Connect Smart Home to devices and external platforms.",
+        "plugins": "Plugins",
+        "pluginsDescription": "Add optional features and capabilities to Smart Home."
     },
     "integrations": {
         "title": "Integrations",

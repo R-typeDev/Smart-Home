@@ -56,6 +56,8 @@ export function applyTranslations(root = document) {
         pageKey = "devices";
     } else if (/^network\/item\/[^/]+$/.test(pageKey)) {
         pageKey = "network";
+    } else if (pageKey.startsWith("extensions/integrations")) {
+        pageKey = "integrations";
     } else {
         pageKey = pageKey.split("/")[0] || "dashboard";
     }
