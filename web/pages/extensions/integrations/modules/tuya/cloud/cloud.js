@@ -10,7 +10,7 @@ const DEVICES_API = "/api/integrations/tuya_cloud/devices";
 const REGISTER_API = "/api/devices/discovery/register";
 
 const LANGUAGES_PATH =
-    "/pages/integrations/modules/tuya/cloud/languages";
+    "/pages/extensions/integrations/modules/tuya/cloud/languages/";
 
 const REGION_NAMES = {
     us: "US",

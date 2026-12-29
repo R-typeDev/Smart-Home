@@ -7,7 +7,7 @@ import {
 const API = "/api/integrations/tuya_local/devices";
 const STATUS_API = "/api/integrations/tuya_local/status";
 const LANGUAGES_PATH =
-    "/pages/integrations/modules/tuya/local/languages";
+    "/pages/extensions/integrations/modules/tuya/local/languages/";
 
 let translations = {};
 

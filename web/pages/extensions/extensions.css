@@ -53,10 +53,28 @@
     border-radius: 10px;
 }
 
-.extension-card-icon img {
+.extension-card-icon::before {
+    content: "";
     display: block;
     width: 24px;
     height: 24px;
+    background-color: currentColor;
+    mask-repeat: no-repeat;
+    mask-position: center;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    -webkit-mask-size: contain;
+}
+
+.extension-card-icon--integrations::before {
+    mask-image: url("/assets/icons/scratch-blocks.svg");
+    -webkit-mask-image: url("/assets/icons/scratch-blocks.svg");
+}
+
+.extension-card-icon--plugins::before {
+    mask-image: url("/assets/icons/puzzle.svg");
+    -webkit-mask-image: url("/assets/icons/puzzle.svg");
 }
 
 .extension-card-content {
