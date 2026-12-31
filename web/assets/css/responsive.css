@@ -6,11 +6,16 @@
         padding: 12px 16px;
     }
 
+    .sidebar-toggle {
+        display: none;
+    }
+
     .app-body {
         flex-direction: column;
     }
 
-    .sidebar {
+    .sidebar,
+    .app-shell.sidebar--collapsed .sidebar {
         width: 100%;
         flex-basis: auto;
         padding: 8px;
@@ -23,8 +28,17 @@
         flex-wrap: wrap;
     }
 
-    .navigation__link {
+    .navigation__link,
+    .app-shell.sidebar--collapsed .navigation__link {
+        justify-content: flex-start;
+        gap: 12px;
         padding: 9px 10px;
+    }
+
+    .navigation__link > span:not(.nav-icon),
+    .app-shell.sidebar--collapsed .navigation__link > span:not(.nav-icon) {
+        max-width: 160px;
+        opacity: 1;
     }
 
     .app-content {

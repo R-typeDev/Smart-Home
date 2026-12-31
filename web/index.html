@@ -8,6 +8,16 @@
 
     <title>Dashboard | Smart Home</title>
 
+    <script>
+        try {
+            if (localStorage.getItem("smart-home-sidebar-collapsed") === "true") {
+                document.documentElement.classList.add("sidebar-initially-collapsed");
+            }
+        } catch {
+            // Sidebar uses the expanded state if localStorage is unavailable.
+        }
+    </script>
+
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="stylesheet" href="/assets/css/main.css">
     <link rel="stylesheet" href="/assets/css/layout.css">
@@ -18,10 +28,27 @@
     <div class="app-shell">
 
         <header class="app-header">
-            <a class="app-brand" href="/dashboard" data-route="/dashboard">
-                <span class="app-brand__icon" aria-hidden="true">⌂</span>
-                <span>Smart Home</span>
-            </a>
+            <div class="app-header__start">
+                <button
+                    class="sidebar-toggle"
+                    id="sidebar-toggle"
+                    type="button"
+                    aria-label="Collapse sidebar"
+                    aria-expanded="true"
+                    aria-controls="app-sidebar"
+                >
+                    <span
+                        class="sidebar-toggle__icon sidebar-toggle__icon--close"
+                        id="sidebar-toggle-icon"
+                        aria-hidden="true"
+                    ></span>
+                </button>
+
+                <a class="app-brand" href="/dashboard" data-route="/dashboard">
+                    <span class="app-brand__icon" aria-hidden="true">⌂</span>
+                    <span>Smart Home</span>
+                </a>
+            </div>
 
             <div class="app-header__actions">
                 <div class="notification-menu" id="notification-menu">
@@ -81,104 +108,60 @@
 
         <div class="app-body">
 
-            <aside class="sidebar">
+            <aside class="sidebar" id="app-sidebar">
                 <nav class="navigation" aria-label="Main navigation">
 
-                    <a
-                        class="navigation__link"
-                        href="/dashboard"
-                        data-route="/dashboard"
-                    >
+                    <a class="navigation__link" href="/dashboard" data-route="/dashboard">
                         <span class="nav-icon nav-icon--dashboard" aria-hidden="true"></span>
                         <span data-i18n="nav.dashboard">Dashboard</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/devices"
-                        data-route="/devices"
-                    >
+                    <a class="navigation__link" href="/devices" data-route="/devices">
                         <span class="nav-icon nav-icon--devices" aria-hidden="true"></span>
                         <span data-i18n="nav.devices">Devices</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/network"
-                        data-route="/network"
-                    >
+                    <a class="navigation__link" href="/network" data-route="/network">
                         <span class="nav-icon nav-icon--network" aria-hidden="true"></span>
                         <span data-i18n="nav.network">Network</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/zones"
-                        data-route="/zones"
-                    >
+                    <a class="navigation__link" href="/zones" data-route="/zones">
                         <span class="nav-icon nav-icon--zones" aria-hidden="true"></span>
                         <span data-i18n="nav.zones">Zones</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/schedules"
-                        data-route="/schedules"
-                    >
+                    <a class="navigation__link" href="/schedules" data-route="/schedules">
                         <span class="nav-icon nav-icon--schedules" aria-hidden="true"></span>
                         <span data-i18n="nav.schedules">Schedules</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/automations"
-                        data-route="/automations"
-                    >
+                    <a class="navigation__link" href="/automations" data-route="/automations">
                         <span class="nav-icon nav-icon--automations" aria-hidden="true"></span>
                         <span data-i18n="nav.automations">Automations</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/energy"
-                        data-route="/energy"
-                    >
+                    <a class="navigation__link" href="/energy" data-route="/energy">
                         <span class="nav-icon nav-icon--energy" aria-hidden="true"></span>
                         <span data-i18n="nav.energy">Energy</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/climate"
-                        data-route="/climate"
-                    >
+                    <a class="navigation__link" href="/climate" data-route="/climate">
                         <span class="nav-icon nav-icon--climate" aria-hidden="true"></span>
                         <span data-i18n="nav.climate">Climate</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/security"
-                        data-route="/security"
-                    >
+                    <a class="navigation__link" href="/security" data-route="/security">
                         <span class="nav-icon nav-icon--security" aria-hidden="true"></span>
                         <span data-i18n="nav.security">Security</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/extensions"
-                        data-route="/extensions"
-                    >
+                    <a class="navigation__link" href="/extensions" data-route="/extensions">
                         <span class="nav-icon nav-icon--extensions" aria-hidden="true"></span>
                         <span data-i18n="nav.extensions">Extensions</span>
                     </a>
 
-                    <a
-                        class="navigation__link"
-                        href="/settings"
-                        data-route="/settings"
-                    >
+                    <a class="navigation__link" href="/settings" data-route="/settings">
                         <span class="nav-icon nav-icon--settings" aria-hidden="true"></span>
                         <span data-i18n="nav.settings">Settings</span>
                     </a>
