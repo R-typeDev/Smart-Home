@@ -145,6 +145,51 @@
     text-transform: capitalize;
 }
 
+/* Home Status */
+
+.dashboard-card--home-status {
+    grid-column: 1 / -1;
+    min-height: auto;
+}
+
+.home-status-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    width: 100%;
+}
+
+.home-status-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+    min-width: 0;
+    min-height: 90px;
+    padding: 16px;
+    box-sizing: border-box;
+    border: 1px solid var(--border-color, #dfe3e8);
+    border-radius: 10px;
+    background: var(--background-secondary, #f3f5f8);
+}
+
+.home-status-item__label {
+    color: var(--text-secondary, #687386);
+    font-size: 13px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.home-status-item__value {
+    color: var(--text-primary, #263238);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+/* Responsive */
+
 @media (max-width: 1100px) {
     .dashboard-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -168,5 +213,15 @@
     .dashboard-card {
         min-height: 160px;
         padding: 16px;
+    }
+
+    .home-status-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .home-status-item {
+        min-height: 85px;
+        padding: 12px;
     }
 }

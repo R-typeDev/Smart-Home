@@ -9,6 +9,7 @@ let languageChangeHandler = null;
 
 const cards = [
     { id: "system", title: "System", description: "Application health" },
+    { id: "home-status", title: "Home Status" },
     { id: "clock", title: "Time" },
     { id: "network", title: "Network", description: "Network status" },
     { id: "devices", title: "Devices", description: "Connected devices" },
@@ -17,6 +18,13 @@ const cards = [
     { id: "climate", title: "Climate", description: "Temperature and humidity" },
     { id: "security", title: "Security", description: "Security status" },
     { id: "events", title: "Events", description: "Recent events" }
+];
+
+const homeStatusItems = [
+    { label: "Devices Online", value: "—" },
+    { label: "Devices Offline", value: "—" },
+    { label: "Active Alerts", value: "—" },
+    { label: "Security Status", value: "—" }
 ];
 
 export function init() {
@@ -82,6 +90,29 @@ export function init() {
             date.id = "dashboard-clock-date";
 
             content.append(time, date);
+            element.append(content);
+        } else if (card.id === "home-status") {
+            element.classList.add("dashboard-card--home-status");
+
+            const content = document.createElement("div");
+            content.className = "home-status-grid";
+
+            for (const item of homeStatusItems) {
+                const metric = document.createElement("div");
+                metric.className = "home-status-item";
+
+                const label = document.createElement("span");
+                label.className = "home-status-item__label";
+                label.textContent = item.label;
+
+                const value = document.createElement("span");
+                value.className = "home-status-item__value";
+                value.textContent = item.value;
+
+                metric.append(label, value);
+                content.append(metric);
+            }
+
             element.append(content);
         } else {
             const description = document.createElement("p");
